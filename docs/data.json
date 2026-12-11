@@ -1,0 +1,1243 @@
+{
+ "generated": "2026-12-11T12:47+01:00",
+ "work": {
+  "name": "Technodat CAE",
+  "address": "třída Tomáše Bati 3295, Zlín",
+  "lat": 49.2252221,
+  "lon": 17.6793147
+ },
+ "budget": 10000,
+ "max_minutes": 30,
+ "sources": [
+  {
+   "name": "Bazoš – byty",
+   "status": "error",
+   "msg": "HTTPError: 404 Client Error: Not Found for url: https://reality.bazos.cz/pronajem/byt/?hledat=&hlokalita=76001&humkreis=25&cenado=16000",
+   "kept": 0,
+   "url": "https://reality.bazos.cz/pronajem/byt/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+  },
+  {
+   "name": "Bazoš – spolubydlení",
+   "status": "error",
+   "msg": "HTTPError: 404 Client Error: Not Found for url: https://reality.bazos.cz/spolubydleni/?hledat=&hlokalita=76001&humkreis=25&cenado=16000",
+   "kept": 0,
+   "url": "https://reality.bazos.cz/spolubydleni/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+  },
+  {
+   "name": "iDNES Reality – Zlín",
+   "status": "ok",
+   "msg": "49 nabídek",
+   "kept": 29,
+   "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
+  },
+  {
+   "name": "iDNES Reality – Otrokovice",
+   "status": "ok",
+   "msg": "9 nabídek",
+   "kept": 8,
+   "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
+  },
+  {
+   "name": "Bezrealitky",
+   "status": "ok",
+   "msg": "16 nabídek",
+   "kept": 13,
+   "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
+  },
+  {
+   "name": "UlovDomov",
+   "status": "ok",
+   "msg": "0 nabídek",
+   "kept": 0,
+   "url": "https://www.ulovdomov.cz/pronajem/bytu/zlin"
+  },
+  {
+   "name": "Sreality",
+   "status": "skipped",
+   "msg": "robots.txt nepovoluje automatický přístup – použijte hlídání přímo na portálu",
+   "kept": 0,
+   "url": "https://www.sreality.cz/hledani/pronajem/byty/zlin?velikost=1%2Bkk,1%2B1,2%2Bkk,2%2B1&cena-do=16000"
+  }
+ ],
+ "market": [
+  {
+   "d": "2026-12-11",
+   "1+kk / 1+1": {
+    "n": 18,
+    "median": 11400,
+    "ppm": 336
+   },
+   "2+kk / 2+1": {
+    "n": 31,
+    "median": 13000,
+    "ppm": 240
+   },
+   "pokoj": {
+    "n": 1,
+    "median": 5800,
+    "ppm": 362
+   }
+  }
+ ],
+ "benchmarks": [
+  {
+   "d": "2026-01-31",
+   "ppm": 268,
+   "label": "Zlínský kraj (realitakroku.cz)"
+  },
+  {
+   "d": "2026-09-30",
+   "ppm": 287,
+   "label": "Zlín (nemovitomat.cz)"
+  }
+ ],
+ "listings": [
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-stefanikova/6b1302771a67c22e260b18a3/",
+   "title": "pronájem bytu 2+1 57 m²",
+   "price": 15000,
+   "locality": "Štefánikova, Zlín",
+   "id": "reality.idnes.cz:6b1302771a67c22e260b18a3",
+   "disp": "2+1",
+   "area": 57.0,
+   "minutes": 20,
+   "ppm": 263,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-j-a-bati/6b11688c843b85bf1e08987c/",
+   "title": "pronájem bytu 1+kk 41 m²",
+   "price": 13500,
+   "locality": "J. A. Bati, Zlín",
+   "id": "reality.idnes.cz:6b11688c843b85bf1e08987c",
+   "disp": "1+kk",
+   "area": 41.0,
+   "minutes": 20,
+   "ppm": 329,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-hradem-ii/6b1a6ee7cb0c20c6b50c92e3/",
+   "title": "pronájem bytu 1+kk 30 m²",
+   "price": 12900,
+   "locality": "Pod Hradem II, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6b1a6ee7cb0c20c6b50c92e3",
+   "disp": "1+kk",
+   "area": 30.0,
+   "minutes": 15,
+   "ppm": 430,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12900
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-sevcovska/6b094c87a10b01b31f06a511/",
+   "title": "pronájem bytu 1+1 42 m²",
+   "price": 11800,
+   "locality": "Ševcovská, Zlín",
+   "id": "reality.idnes.cz:6b094c87a10b01b31f06a511",
+   "disp": "1+1",
+   "area": 42.0,
+   "minutes": 20,
+   "ppm": 281,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11800
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-podvesna-iv/6ae0746268e5bd46510cbf76/",
+   "title": "pronájem bytu 2+1 70 m²",
+   "price": 12400,
+   "locality": "Podvesná IV, Zlín",
+   "id": "reality.idnes.cz:6ae0746268e5bd46510cbf76",
+   "disp": "2+1",
+   "area": 70.0,
+   "minutes": 20,
+   "ppm": 177,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12400
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-druzstevni/6b1953e0c12653f63001cac7/",
+   "title": "pronájem bytu 1+kk 31 m²",
+   "price": 11000,
+   "locality": "Družstevní, Zlín",
+   "id": "reality.idnes.cz:6b1953e0c12653f63001cac7",
+   "disp": "1+kk",
+   "area": 31.0,
+   "minutes": 20,
+   "ppm": 355,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-bonecko-i/6b194f7936214a5eb60ed77a/",
+   "title": "pronájem bytu 2+kk 35 m²",
+   "price": 12000,
+   "locality": "Boněcko I, Zlín - Příluky",
+   "id": "reality.idnes.cz:6b194f7936214a5eb60ed77a",
+   "disp": "2+kk",
+   "area": 35.0,
+   "minutes": 25,
+   "ppm": 343,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-zelinova/6b193045ddeae736f10982a0/",
+   "title": "pronájem bytu 1+kk 32 m²",
+   "price": 10500,
+   "locality": "Zelinova, Zlín",
+   "id": "reality.idnes.cz:6b193045ddeae736f10982a0",
+   "disp": "1+kk",
+   "area": 32.0,
+   "minutes": 20,
+   "ppm": 328,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 10500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-svat-cecha/6b1801a27044b3167e0589cb/",
+   "title": "pronájem bytu 1+kk 22 m²",
+   "price": 7000,
+   "locality": "Svat. Čecha, Zlín - Prštné",
+   "id": "reality.idnes.cz:6b1801a27044b3167e0589cb",
+   "disp": "1+kk",
+   "area": 22.0,
+   "minutes": 10,
+   "ppm": 318,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 7000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-tyrsova/6b17c7b60a61397b5708e4e8/",
+   "title": "pronájem bytu 2+1 55 m²",
+   "price": 13500,
+   "locality": "Tyršova, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6b17c7b60a61397b5708e4e8",
+   "disp": "2+1",
+   "area": 55.0,
+   "minutes": 15,
+   "ppm": 245,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin-m-knesla/6aca81f9b4eadb4dbd038d25/"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6b06e0bfe97ce2782206ea74/",
+   "title": "pronájem bytu 2+1 66 m²",
+   "price": 15600,
+   "locality": "Padělky IX, Zlín",
+   "id": "reality.idnes.cz:6b06e0bfe97ce2782206ea74",
+   "disp": "2+1",
+   "area": 66.0,
+   "minutes": 20,
+   "ppm": 236,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15600
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-trida-3-kvetna/6b16eb8e14c833a7080ef805/",
+   "title": "pronájem bytu 2+1 56 m²",
+   "price": 13000,
+   "locality": "třída 3. května, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6b16eb8e14c833a7080ef805",
+   "disp": "2+1",
+   "area": 56.0,
+   "minutes": 15,
+   "ppm": 232,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-hradem-i/6b167f410df7a5f72b045729/",
+   "title": "pronájem bytu 1+kk 34 m²",
+   "price": 16000,
+   "locality": "Pod Hradem I, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6b167f410df7a5f72b045729",
+   "disp": "1+kk",
+   "area": 34.0,
+   "minutes": 15,
+   "ppm": 471,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 16000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-okruzni/6b06c4507e6daf7d3b003a3b/",
+   "title": "pronájem bytu 2+1 45 m²",
+   "price": 12900,
+   "locality": "Okružní, Zlín",
+   "id": "reality.idnes.cz:6b06c4507e6daf7d3b003a3b",
+   "disp": "2+1",
+   "area": 45.0,
+   "minutes": 20,
+   "ppm": 287,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12900
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin/6af329bcb3708efd9e0ce7ae/",
+   "title": "pronájem bytu 2+1 54 m²",
+   "price": 15000,
+   "locality": "Zlín - Malenovice",
+   "id": "reality.idnes.cz:6af329bcb3708efd9e0ce7ae",
+   "disp": "2+1",
+   "area": 54.0,
+   "minutes": 15,
+   "ppm": 278,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-lesenska/6a9fe80be5e450d32b0a85f5/",
+   "title": "pronájem bytu 2+1 78 m²",
+   "price": 15000,
+   "locality": "Lešenská, Zlín - Kostelec",
+   "id": "reality.idnes.cz:6a9fe80be5e450d32b0a85f5",
+   "disp": "2+1",
+   "area": 78.0,
+   "minutes": 30,
+   "ppm": 192,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-mlynska/6afdecbc53ed99064701e4d5/",
+   "title": "pronájem bytu 2+1 53 m²",
+   "price": 13000,
+   "locality": "Mlýnská, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6afdecbc53ed99064701e4d5",
+   "disp": "2+1",
+   "area": 53.0,
+   "minutes": 15,
+   "ppm": 245,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-na-honech-ii/6ad2052f2ab50cdafc0022be/",
+   "title": "pronájem bytu 2+1 45 m²",
+   "price": 15500,
+   "locality": "Na Honech II, Zlín",
+   "id": "reality.idnes.cz:6ad2052f2ab50cdafc0022be",
+   "disp": "2+1",
+   "area": 45.0,
+   "minutes": 20,
+   "ppm": 344,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-kriby/6afb01b9e57d81ee33070256/",
+   "title": "pronájem bytu 2+kk 55 m²",
+   "price": 16000,
+   "locality": "Pod Křiby, Zlín",
+   "id": "reality.idnes.cz:6afb01b9e57d81ee33070256",
+   "disp": "2+kk",
+   "area": 55.0,
+   "minutes": 20,
+   "ppm": 291,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 16000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-mlynska/6af4989e9379e8b6ec036667/",
+   "title": "pronájem bytu 2+1 52 m²",
+   "price": 12800,
+   "locality": "Mlýnská, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6af4989e9379e8b6ec036667",
+   "disp": "2+1",
+   "area": 52.0,
+   "minutes": 15,
+   "ppm": 246,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12800
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-stefanikova/6af1f324c071802758015ede/",
+   "title": "pronájem pokoje 16 m²",
+   "price": 5800,
+   "locality": "Štefánikova, Zlín",
+   "id": "reality.idnes.cz:6af1f324c071802758015ede",
+   "disp": "pokoj",
+   "area": 16.0,
+   "minutes": 20,
+   "ppm": 362,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 5800
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-lorencova/6af18ffadef6ec0fb30d767e/",
+   "title": "pronájem bytu 1+kk 31 m²",
+   "price": 13500,
+   "locality": "Lorencova, Zlín",
+   "id": "reality.idnes.cz:6af18ffadef6ec0fb30d767e",
+   "disp": "1+kk",
+   "area": 31.0,
+   "minutes": 20,
+   "ppm": 435,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-mlynska/6ae8d8d85516042582036ae1/",
+   "title": "pronájem bytu 2+1 51 m²",
+   "price": 12000,
+   "locality": "Mlýnská, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6ae8d8d85516042582036ae1",
+   "disp": "2+1",
+   "area": 51.0,
+   "minutes": 15,
+   "ppm": 235,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-sevcovska/6ae49c7efe4c3b9c89037738/",
+   "title": "pronájem bytu 1+kk 34 m²",
+   "price": 13500,
+   "locality": "Ševcovská, Zlín",
+   "id": "reality.idnes.cz:6ae49c7efe4c3b9c89037738",
+   "disp": "1+kk",
+   "area": 34.0,
+   "minutes": 20,
+   "ppm": 397,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-dlouha/6ae2351ca7f3bfd6b001c644/",
+   "title": "pronájem bytu 2+1 56 m²",
+   "price": 12500,
+   "locality": "Dlouhá, Zlín",
+   "id": "reality.idnes.cz:6ae2351ca7f3bfd6b001c644",
+   "disp": "2+1",
+   "area": 56.0,
+   "minutes": 20,
+   "ppm": 223,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin/6addde84cfe82163480deb04/",
+   "title": "pronájem bytu 2+kk 64 m²",
+   "price": 13850,
+   "locality": "Zlín",
+   "id": "reality.idnes.cz:6addde84cfe82163480deb04",
+   "disp": "2+kk",
+   "area": 64.0,
+   "minutes": 20,
+   "ppm": 216,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13850
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-m-knesla/6aca81f9b4eadb4dbd038d25/",
+   "title": "pronájem bytu 2+1 55 m²",
+   "price": 13500,
+   "locality": "M. Knesla, Zlín",
+   "id": "reality.idnes.cz:6aca81f9b4eadb4dbd038d25",
+   "disp": "2+1",
+   "area": 55.0,
+   "minutes": 20,
+   "ppm": 245,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin-tyrsova/6b17c7b60a61397b5708e4e8/"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-vetrna/6ac7470f3adc1fc1bc0d350d/",
+   "title": "pronájem bytu 2+1 63 m²",
+   "price": 14900,
+   "locality": "Větrná, Zlín",
+   "id": "reality.idnes.cz:6ac7470f3adc1fc1bc0d350d",
+   "disp": "2+1",
+   "area": 63.0,
+   "minutes": 20,
+   "ppm": 237,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 14900
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6ac5190bccaab3c7c4005600/",
+   "title": "pronájem bytu 2+1 59 m²",
+   "price": 15000,
+   "locality": "Padělky IX, Zlín",
+   "id": "reality.idnes.cz:6ac5190bccaab3c7c4005600",
+   "disp": "2+1",
+   "area": 59.0,
+   "minutes": 20,
+   "ppm": 254,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b19b2756277bd57b40fe525/",
+   "title": "pronájem bytu 1+kk 26 m²",
+   "price": 10500,
+   "locality": "J. Jabůrkové, Otrokovice",
+   "id": "reality.idnes.cz:6b19b2756277bd57b40fe525",
+   "disp": "1+kk",
+   "area": 26.0,
+   "minutes": 20,
+   "ppm": 404,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 10500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice/6ae4be7f7118605bd10f4ece/",
+   "title": "pronájem bytu 2+1 52 m²",
+   "price": 13900,
+   "locality": "Otrokovice",
+   "id": "reality.idnes.cz:6ae4be7f7118605bd10f4ece",
+   "disp": "2+1",
+   "area": 52.0,
+   "minutes": 20,
+   "ppm": 267,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13900
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b06c76ae112a262cc0d3da7/",
+   "title": "pronájem bytu 1+kk 28 m²",
+   "price": 10150,
+   "locality": "J. Jabůrkové, Otrokovice",
+   "id": "reality.idnes.cz:6b06c76ae112a262cc0d3da7",
+   "disp": "1+kk",
+   "area": 28.0,
+   "minutes": 20,
+   "ppm": 362,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 10150
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-moravni/6afd8901966d5c731201829c/",
+   "title": "pronájem bytu 2+kk 56 m²",
+   "price": 13900,
+   "locality": "Moravní, Otrokovice",
+   "id": "reality.idnes.cz:6afd8901966d5c731201829c",
+   "disp": "2+kk",
+   "area": 56.0,
+   "minutes": 20,
+   "ppm": 248,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 13900
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-svobodova/6b0d606270cdd8553804a7f2/",
+   "title": "pronájem bytu 1+1 35 m²",
+   "price": 12000,
+   "locality": "Svobodova, Otrokovice",
+   "id": "reality.idnes.cz:6b0d606270cdd8553804a7f2",
+   "disp": "1+1",
+   "area": 35.0,
+   "minutes": 20,
+   "ppm": 343,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-spojencu/6b0956f7f66b561cd5035877/",
+   "title": "pronájem bytu 1+kk 32 m²",
+   "price": 10000,
+   "locality": "tř. Spojenců, Otrokovice",
+   "id": "reality.idnes.cz:6b0956f7f66b561cd5035877",
+   "disp": "1+kk",
+   "area": 32.0,
+   "minutes": 20,
+   "ppm": 312,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-nadrazni/6b01735f96ddfc03d604d9aa/",
+   "title": "pronájem bytu 2+1 52 m²",
+   "price": 12500,
+   "locality": "Nádražní, Otrokovice",
+   "id": "reality.idnes.cz:6b01735f96ddfc03d604d9aa",
+   "disp": "2+1",
+   "area": 52.0,
+   "minutes": 20,
+   "ppm": 240,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-na-ulicce/6b00250a3114832eb90b560d/",
+   "title": "pronájem bytu 2+1 63 m²",
+   "price": 14000,
+   "locality": "Na Uličce, Otrokovice",
+   "id": "reality.idnes.cz:6b00250a3114832eb90b560d",
+   "disp": "2+1",
+   "area": 63.0,
+   "minutes": 20,
+   "ppm": 222,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 14000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1098387-nabidka-pronajem-bytu-na-honech-iii-zlin",
+   "title": "DISP_2_1",
+   "price": 12000,
+   "area": 45.0,
+   "lat": 49.2379794,
+   "lon": 17.672208,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1098387",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 1.5,
+   "ppm": 267,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/614885-nabidka-pronajem-bytu-zelinova-zlin",
+   "title": "DISP_1_KK",
+   "price": 12000,
+   "area": 37.0,
+   "lat": 49.242047,
+   "lon": 17.673317,
+   "locality": "",
+   "id": "www.bezrealitky.cz:614885",
+   "disp": "1+kk",
+   "minutes": null,
+   "km": 1.9,
+   "ppm": 324,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/639037-nabidka-pronajem-bytu-palackeho-bystrice-pod-hostynem",
+   "title": "DISP_1_1",
+   "price": 10000,
+   "area": 29.0,
+   "lat": 49.397522,
+   "lon": 17.675192,
+   "locality": "",
+   "id": "www.bezrealitky.cz:639037",
+   "disp": "1+1",
+   "minutes": null,
+   "km": 19.2,
+   "ppm": 345,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/794179-nabidka-pronajem-bytu-svazarmovska-roznov-pod-radhostem",
+   "title": "DISP_2_1",
+   "price": 8485,
+   "area": 65.0,
+   "lat": 49.46616,
+   "lon": 18.12784,
+   "locality": "",
+   "id": "www.bezrealitky.cz:794179",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 42.1,
+   "ppm": 131,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 8485
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/823521-nabidka-pronajem-bytu-bozeny-nemcove-uherske-hradiste",
+   "title": "DISP_1_1",
+   "price": 8250,
+   "area": 32.0,
+   "lat": 49.0639775,
+   "lon": 17.4641725,
+   "locality": "",
+   "id": "www.bezrealitky.cz:823521",
+   "disp": "1+1",
+   "minutes": null,
+   "km": 23.8,
+   "ppm": 258,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 8250
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici",
+   "title": "DISP_2_1",
+   "price": 11000,
+   "area": 50.0,
+   "lat": 49.475733,
+   "lon": 17.980546,
+   "locality": "",
+   "id": "www.bezrealitky.cz:627332",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 35.4,
+   "ppm": 220,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": [
+    "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin"
+   ]
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1096137-nabidka-pronajem-bytu-hlavni-zubri",
+   "title": "DISP_1_KK",
+   "price": 15500,
+   "area": 52.0,
+   "lat": 49.4650501,
+   "lon": 18.0917575,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1096137",
+   "disp": "1+kk",
+   "minutes": null,
+   "km": 40.0,
+   "ppm": 298,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 15500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1096096-nabidka-pronajem-bytu-stepanska-vsetin",
+   "title": "DISP_2_1",
+   "price": 9000,
+   "area": 70.0,
+   "lat": 49.3358926,
+   "lon": 17.9866738,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1096096",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 25.5,
+   "ppm": 129,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 9000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/150653-nabidka-pronajem-bytu-husova",
+   "title": "DISP_2_1",
+   "price": 11300,
+   "area": 56.0,
+   "lat": 49.2039535,
+   "lon": 17.5814965,
+   "locality": "",
+   "id": "www.bezrealitky.cz:150653",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 7.5,
+   "ppm": 202,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11300
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/633496-nabidka-pronajem-bytu-beckovska-zlin",
+   "title": "DISP_2_1",
+   "price": 11000,
+   "area": 67.0,
+   "lat": 49.232986,
+   "lon": 17.676365,
+   "locality": "",
+   "id": "www.bezrealitky.cz:633496",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 0.9,
+   "ppm": 164,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin",
+   "title": "DISP_2_1",
+   "price": 11000,
+   "area": 50.0,
+   "lat": 49.2305376,
+   "lon": 17.6777813,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1092222",
+   "disp": "2+1",
+   "minutes": null,
+   "km": 0.6,
+   "ppm": 220,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": [
+    "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici"
+   ]
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1090793-nabidka-pronajem-bytu-partyzanska-roznov-pod-radhostem",
+   "title": "DISP_1_1",
+   "price": 8500,
+   "area": 40.0,
+   "lat": 49.4581582,
+   "lon": 18.144264,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1090793",
+   "disp": "1+1",
+   "minutes": null,
+   "km": 42.5,
+   "ppm": 212,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 8500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1088409-nabidka-pronajem-bytu-vozenilkova-zlin",
+   "title": "DISP_2_KK",
+   "price": 14500,
+   "area": 53.0,
+   "lat": 49.2408675,
+   "lon": 17.671125,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1088409",
+   "disp": "2+kk",
+   "minutes": null,
+   "km": 1.8,
+   "ppm": 274,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-11",
+   "history": [
+    {
+     "d": "2026-12-11",
+     "p": 14500
+    }
+   ],
+   "last_seen": "2026-12-11",
+   "active": true,
+   "dups": []
+  }
+ ]
+}
