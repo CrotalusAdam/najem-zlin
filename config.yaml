@@ -15,11 +15,11 @@ sources:
   - name: Bazoš – byty
     parser: bazos
     paging: bazos
-    url: "https://reality.bazos.cz/pronajem/byt/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+    url: "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   - name: Bazoš – spolubydlení
     parser: bazos
     paging: bazos
-    url: "https://reality.bazos.cz/spolubydleni/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+    url: "https://reality.bazos.cz/pronajmu/podnajem/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   - name: iDNES Reality – Zlín
     parser: idnes
     paging: "query:page"
