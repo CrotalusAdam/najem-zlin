@@ -1,10 +1,13 @@
 name: update
 on:
   schedule:
-    - cron: "30 5,16 * * *"   # cca 6:30 a 17:30 našeho času
+    - cron: "17 * * * *"   # každou hodinu v xx:17
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
