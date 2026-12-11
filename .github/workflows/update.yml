@@ -1,0 +1,23 @@
+name: update
+on:
+  schedule:
+    - cron: "30 5,16 * * *"   # cca 6:30 a 17:30 našeho času
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tracker.py
+      - run: |
+          git config user.name "najem-bot"
+          git config user.email "najem-bot@users.noreply.github.com"
+          git add data docs/data.json
+          git commit -m "data $(date -u +%F_%H%M)" || echo "beze změn"
+          git push
