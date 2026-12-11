@@ -1,0 +1,71 @@
+user_agent: "NajemZlinTracker/1.0 (osobni pouziti; kontakt: VAS@EMAIL.cz)"
+delay_s: 4          # pauza mezi požadavky
+budget: 10000       # výchozí filtr ceny na webu
+price_cap: 16000    # stahuje se i dražší kvůli statistikám trhu
+max_minutes: 30
+
+work:
+  name: "Technodat CAE"
+  address: "třída Tomáše Bati 3295, Zlín"
+  # lat: 49.0       # volitelně z mapy.cz, jinak se dohledá automaticky
+  # lon: 17.0
+
+# URL ideálně zkopírujte z prohlížeče po nastavení filtrů na portálu
+sources:
+  - name: Bazoš – byty
+    parser: bazos
+    paging: bazos
+    url: "https://reality.bazos.cz/pronajem/byt/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+  - name: Bazoš – spolubydlení
+    parser: bazos
+    paging: bazos
+    url: "https://reality.bazos.cz/spolubydleni/?hledat=&hlokalita=76001&humkreis=25&cenado=16000"
+  - name: iDNES Reality – Zlín
+    parser: idnes
+    paging: "query:page"
+    url: "https://reality.idnes.cz/s/pronajem/byty/zlin/"
+  - name: iDNES Reality – Otrokovice
+    parser: idnes
+    paging: "query:page"
+    url: "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
+  - name: Bezrealitky
+    parser: embedded
+    paging: "query:page"
+    link_prefix: "https://www.bezrealitky.cz/nemovitosti-byty-domy/"
+    url: "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
+  - name: UlovDomov
+    parser: embedded
+    paging: "query:page"
+    url: "https://www.ulovdomov.cz/pronajem/bytu/zlin"
+  - name: Sreality
+    parser: embedded
+    paging: "query:strana"
+    url: "https://www.sreality.cz/hledani/pronajem/byty/zlin?velikost=1%2Bkk,1%2B1,2%2Bkk,2%2B1&cena-do=16000"
+
+# Minuty MHD do práce – ODHAD, upravte podle idos.cz (vyhrává nejdelší shoda)
+zones:
+  "zlín": 20
+  "centrum": 15
+  "louky": 10
+  "prštné": 10
+  "malenovice": 15
+  "jižní svahy": 25
+  "podlesí": 25
+  "kudlov": 25
+  "příluky": 25
+  "mladcová": 25
+  "lužkovice": 30
+  "kostelec": 30
+  "štípa": 35
+  "otrokovice": 20
+  "kvítkovice": 25
+  "napajedla": 35
+  "tlumačov": 35
+  "želechovice": 35
+  "fryšták": 40
+  "vizovice": 45
+
+# Veřejné statistiky pro srovnání v grafu (Kč/m²/měsíc, všechny byty)
+benchmarks:
+  - {d: "2026-01-31", ppm: 268, label: "Zlínský kraj (realitakroku.cz)"}
+  - {d: "2026-09-30", ppm: 287, label: "Zlín (nemovitomat.cz)"}
