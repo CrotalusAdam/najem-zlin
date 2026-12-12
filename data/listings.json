@@ -198,7 +198,7 @@
    }
   ],
   "last_seen": "2026-12-12",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b17c7b60a61397b5708e4e8": {
@@ -266,7 +266,7 @@
    }
   ],
   "last_seen": "2026-12-12",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b167f410df7a5f72b045729": {
@@ -289,9 +289,7 @@
   ],
   "last_seen": "2026-12-12",
   "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227446347/pronajem-luxusniho-bytu-1kk-zlin-malenovice.php"
-  ]
+  "dups": []
  },
  "reality.idnes.cz:6b06c4507e6daf7d3b003a3b": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-okruzni/6b06c4507e6daf7d3b003a3b/",
@@ -1713,7 +1711,7 @@
    }
   ],
   "last_seen": "2026-12-12",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227490442": {
@@ -1869,10 +1867,8 @@
    }
   ],
   "last_seen": "2026-12-12",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-hradem-i/6b167f410df7a5f72b045729/"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.bazos.cz:227446328": {
   "url": "https://reality.bazos.cz/inzerat/227446328/pronajem-bytu21-uhersky-brod-saripova.php",
@@ -2091,6 +2087,50 @@
    {
     "d": "2026-12-12",
     "p": 13000
+   }
+  ],
+  "last_seen": "2026-12-12",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:227644514": {
+  "url": "https://reality.bazos.cz/inzerat/227644514/pronajem-bytu-1kk-v-centru-uherskeho-hradiste-sklep.php",
+  "title": "Pronajem bytu 1+kk v centru Uherskeho Hradiste + sklep",
+  "price": 10000,
+  "locality": "Uherské Hradiště 686 01",
+  "id": "reality.bazos.cz:227644514",
+  "disp": "1+kk",
+  "area": 29.0,
+  "minutes": null,
+  "ppm": 345,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-12",
+  "history": [
+   {
+    "d": "2026-12-12",
+    "p": 10000
+   }
+  ],
+  "last_seen": "2026-12-12",
+  "active": true,
+  "dups": []
+ },
+ "reality.idnes.cz:6b040b0013e30e999905f03e": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-u-zimniho-stadionu/6b040b0013e30e999905f03e/",
+  "title": "pronájem bytu 1+1 25 m²",
+  "price": 13900,
+  "locality": "U Zimního stadionu, Zlín",
+  "id": "reality.idnes.cz:6b040b0013e30e999905f03e",
+  "disp": "1+1",
+  "area": 25.0,
+  "minutes": 20,
+  "ppm": 556,
+  "source": "iDNES Reality – Zlín",
+  "first_seen": "2026-12-12",
+  "history": [
+   {
+    "d": "2026-12-12",
+    "p": 13900
    }
   ],
   "last_seen": "2026-12-12",
