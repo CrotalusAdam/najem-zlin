@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:32+01:00",
+ "generated": "2026-12-15T15:00+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 35,
+   "kept": 36,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -26,8 +26,8 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "46 nabídek",
-   "kept": 27,
+   "msg": "52 nabídek",
+   "kept": 36,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -40,8 +40,8 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "16 nabídek",
-   "kept": 13,
+   "msg": "17 nabídek",
+   "kept": 12,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -131,6 +131,24 @@
     "median": 6500,
     "ppm": 356
    }
+  },
+  {
+   "d": "2026-12-15",
+   "1+kk / 1+1": {
+    "n": 44,
+    "median": 11500,
+    "ppm": 337
+   },
+   "2+kk / 2+1": {
+    "n": 42,
+    "median": 13675,
+    "ppm": 248
+   },
+   "pokoj": {
+    "n": 8,
+    "median": 5900,
+    "ppm": 350
+   }
   }
  ],
  "benchmarks": [
@@ -164,7 +182,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -186,7 +204,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -208,7 +226,7 @@
      "p": 12900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -230,7 +248,7 @@
      "p": 11800
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -253,7 +271,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -275,10 +293,8 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227541025/pronajem-byt-1kk-31-m-zlin-druzstevni.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-bonecko-i/6b194f7936214a5eb60ed77a/",
@@ -299,10 +315,8 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227540330/pronajem-bytu-2kk-35-m-zlin-priluky-evc-14607.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-zelinova/6b193045ddeae736f10982a0/",
@@ -323,7 +337,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -367,10 +381,8 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-m-knesla/6aca81f9b4eadb4dbd038d25/"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6b06e0bfe97ce2782206ea74/",
@@ -390,7 +402,7 @@
      "p": 15600
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -439,7 +451,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -460,7 +472,7 @@
      "p": 12900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -482,9 +494,11 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
-   "active": false,
-   "dups": []
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227022484/pronajem-moderniho-bytu-21-54-m-po-kompletni-rekonstrukc.php"
+   ]
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-lesenska/6a9fe80be5e450d32b0a85f5/",
@@ -526,7 +540,7 @@
      "p": 13000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -548,7 +562,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227741608/21-na-honech-pekna-a-klidna-lokalita-evc-zl04939.php"
@@ -594,7 +608,7 @@
      "p": 12800
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -616,7 +630,7 @@
      "p": 5800
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -638,7 +652,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -660,7 +674,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -682,7 +696,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -704,7 +718,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -726,7 +740,7 @@
      "p": 13850
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -748,11 +762,9 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-tyrsova/6b17c7b60a61397b5708e4e8/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-vetrna/6ac7470f3adc1fc1bc0d350d/",
@@ -772,7 +784,7 @@
      "p": 14900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -794,7 +806,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227531079/pronajem-bytu-21-59-m-zlin-evc-zl04909.php"
@@ -818,7 +830,7 @@
      "p": 10500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -862,7 +874,7 @@
      "p": 10150
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -884,7 +896,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -906,7 +918,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -950,7 +962,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -972,7 +984,7 @@
      "p": 14000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -997,7 +1009,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1022,7 +1034,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1047,7 +1059,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1072,7 +1084,7 @@
      "p": 8485
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1097,7 +1109,7 @@
      "p": 8250
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1122,7 +1134,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin"
@@ -1149,7 +1161,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1174,7 +1186,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1200,7 +1212,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1224,7 +1236,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1249,7 +1261,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici"
@@ -1276,7 +1288,7 @@
      "p": 8500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1323,7 +1335,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1345,7 +1357,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1367,7 +1379,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1389,7 +1401,7 @@
      "p": 14300
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1411,9 +1423,11 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
-   "dups": []
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin/6af329bcb3708efd9e0ce7ae/"
+   ]
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227618984/pronajem-bytu-1kk-46-m-hulin-evc-n10161.php",
@@ -1433,7 +1447,7 @@
      "p": 11500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1455,7 +1469,7 @@
      "p": 11500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1477,7 +1491,7 @@
      "p": 14500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1499,7 +1513,7 @@
      "p": 13000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1521,7 +1535,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1543,7 +1557,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1565,7 +1579,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1587,7 +1601,7 @@
      "p": 12300
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1609,7 +1623,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1631,11 +1645,9 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-druzstevni/6b1953e0c12653f63001cac7/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227540330/pronajem-bytu-2kk-35-m-zlin-priluky-evc-14607.php",
@@ -1655,11 +1667,9 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-bonecko-i/6b194f7936214a5eb60ed77a/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227536490/pronajem-bytu-2kk-s-vyhrazenym-parkovacim-stanim-51-m-uh.php",
@@ -1680,7 +1690,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1701,7 +1711,7 @@
      "p": 10500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1723,7 +1733,7 @@
      "p": 7000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1745,7 +1755,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6ac5190bccaab3c7c4005600/"
@@ -1769,7 +1779,7 @@
      "p": 14000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -1792,7 +1802,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1814,7 +1824,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1836,7 +1846,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1880,7 +1890,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2055,7 +2065,7 @@
      "p": 14000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2077,7 +2087,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2099,7 +2109,7 @@
      "p": 4000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2121,7 +2131,7 @@
      "p": 8000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2143,7 +2153,7 @@
      "p": 6000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2165,7 +2175,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2187,7 +2197,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2209,7 +2219,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-nad-stranemi/6b113940f829b88d610b2bd9/"
@@ -2236,7 +2246,7 @@
      "p": 13000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2258,7 +2268,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2302,7 +2312,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2325,7 +2335,7 @@
     }
    ],
    "last_seen": "2026-12-14",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2346,7 +2356,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2368,7 +2378,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2390,7 +2400,7 @@
      "p": 14800
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2412,7 +2422,7 @@
      "p": 14500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2434,7 +2444,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-na-honech-ii/6ad2052f2ab50cdafc0022be/"
@@ -2458,7 +2468,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2480,7 +2490,7 @@
      "p": 6500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": []
   },
@@ -2502,11 +2512,481 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-podlesi-v/6b1bfc5c02b4feee0306306c/"
    ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227785119/pronajem-bytu-1kk-ulice-vejvanovska-zlin.php",
+   "title": "PRONÁJEM BYTU 1+kk, ulice Vejvanovská, Zlín",
+   "price": 11900,
+   "locality": "Zlín 760 05",
+   "id": "reality.bazos.cz:227785119",
+   "disp": "1+kk",
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 11900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227016704/pronajem-byt-2kk-82-m2-zlin-ul-hrncirska-evc-03713.php",
+   "title": "pronájem byt 2+kk - 82 m2 Zlín ul. Hrnčířská, ev.č. 03713",
+   "price": 15000,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:227016704",
+   "disp": "2+kk",
+   "area": 82.0,
+   "minutes": 20,
+   "ppm": 183,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin-hrncirska/6b096ff94bcaf48d1a0b31e5/"
+   ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227790486/pronajem-bytu-11-ihned-evc-zl05016.php",
+   "title": "Pronájem bytu 1+1 Podhoří, Zlín, ihned, ev.č. ZL05016",
+   "price": 10000,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:227790486",
+   "disp": "1+1",
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227785951/pronajem-moderniho-1kk-tecovice-novostavba.php",
+   "title": "Pronájem moderního  1+kk Tečovice novostavba",
+   "price": 10900,
+   "locality": "Zlín 763 02",
+   "id": "reality.bazos.cz:227785951",
+   "disp": "1+kk",
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227785050/pronajem-pokoje-pro-studentku-v-rodinnem-dome-zlin-louky-v-b.php",
+   "title": "Pronájem pokoje pro studentku v rodinném domě Zlín-Louky v b",
+   "price": 4400,
+   "locality": "Zlín 763 02",
+   "id": "reality.bazos.cz:227785050",
+   "disp": "pokoj",
+   "area": null,
+   "minutes": 10,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 4400
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227784426/pronajem-21-59-m-zlin-padelky-volny-ihned.php",
+   "title": "PRONÁJEM: 2+1, 59 m², Zlín Padělky, volný ihned",
+   "price": 15500,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:227784426",
+   "disp": "2+1",
+   "area": 59.0,
+   "minutes": 20,
+   "ppm": 263,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 15500
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6b210e3d095b351f82052a1d/"
+   ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227763937/pronajem-bytu-11-35-m-bojkovice-nad-zahradami.php",
+   "title": "Pronájem  bytu 1+1, 35 m², Bojkovice - Nad Zahradami",
+   "price": 10500,
+   "locality": "Uherské Hradiště 687 71",
+   "id": "reality.bazos.cz:227763937",
+   "disp": "1+1",
+   "area": 35.0,
+   "minutes": null,
+   "ppm": 300,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10500
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-l-vachy/6b213543821f51e53505ed83/",
+   "title": "pronájem bytu 1+1 44 m²",
+   "price": 10000,
+   "locality": "L. Váchy, Zlín - Prštné",
+   "id": "reality.idnes.cz:6b213543821f51e53505ed83",
+   "disp": "1+1",
+   "area": 44.0,
+   "minutes": 10,
+   "ppm": 227,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-hradem-i/6b212c0c4373aa7237015205/",
+   "title": "pronájem bytu 1+kk 34 m²",
+   "price": 15000,
+   "locality": "Pod Hradem I, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6b212c0c4373aa7237015205",
+   "disp": "1+kk",
+   "area": 34.0,
+   "minutes": 15,
+   "ppm": 441,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-k-luham/6b21103b931ecd8997068968/",
+   "title": "pronájem pokoje 17 m²",
+   "price": 4400,
+   "locality": "K Luhám, Zlín - Louky",
+   "id": "reality.idnes.cz:6b21103b931ecd8997068968",
+   "disp": "pokoj",
+   "area": 17.0,
+   "minutes": 10,
+   "ppm": 259,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 4400
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6b210e3d095b351f82052a1d/",
+   "title": "pronájem bytu 2+1 59 m²",
+   "price": 15500,
+   "locality": "Padělky IX, Zlín",
+   "id": "reality.idnes.cz:6b210e3d095b351f82052a1d",
+   "disp": "2+1",
+   "area": 59.0,
+   "minutes": 20,
+   "ppm": 263,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 15500
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227784426/pronajem-21-59-m-zlin-padelky-volny-ihned.php"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-podlesi-v/6b1167d81114bf73f9098a1f/",
+   "title": "pronájem bytu 1+1 36 m²",
+   "price": 11900,
+   "locality": "Podlesí V, Zlín",
+   "id": "reality.idnes.cz:6b1167d81114bf73f9098a1f",
+   "disp": "1+1",
+   "area": 36.0,
+   "minutes": 25,
+   "ppm": 331,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 11900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-hrncirska/6b096ff94bcaf48d1a0b31e5/",
+   "title": "pronájem bytu 2+kk 82 m²",
+   "price": 15000,
+   "locality": "Hrnčířská, Zlín",
+   "id": "reality.idnes.cz:6b096ff94bcaf48d1a0b31e5",
+   "disp": "2+kk",
+   "area": 82.0,
+   "minutes": 20,
+   "ppm": 183,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227016704/pronajem-byt-2kk-82-m2-zlin-ul-hrncirska-evc-03713.php"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
+   "title": "pronájem bytu 1+kk 40 m²",
+   "price": 14900,
+   "locality": "Kvítková, Zlín",
+   "id": "reality.idnes.cz:6b038f490c12d6032702f783",
+   "disp": "1+kk",
+   "area": 40.0,
+   "minutes": 20,
+   "ppm": 372,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 14900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b10c8766fef6fa1050ae6ac/",
+   "title": "pronájem bytu 1+kk 39 m²",
+   "price": 13900,
+   "locality": "Kvítková, Zlín",
+   "id": "reality.idnes.cz:6b10c8766fef6fa1050ae6ac",
+   "disp": "1+kk",
+   "area": 39.0,
+   "minutes": 20,
+   "ppm": 356,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 13900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-lorencova/6b083fa14507e01b9e03e185/",
+   "title": "pronájem bytu 2+1 62 m²",
+   "price": 12000,
+   "locality": "Lorencova, Zlín",
+   "id": "reality.idnes.cz:6b083fa14507e01b9e03e185",
+   "disp": "2+1",
+   "area": 62.0,
+   "minutes": 20,
+   "ppm": 194,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 12000
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-stefanikova/6b07d9a93c1a96a3dc06197b/",
+   "title": "pronájem bytu 1+kk 26 m²",
+   "price": 10990,
+   "locality": "Štefánikova, Zlín",
+   "id": "reality.idnes.cz:6b07d9a93c1a96a3dc06197b",
+   "disp": "1+kk",
+   "area": 26.0,
+   "minutes": 20,
+   "ppm": 423,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10990
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-druzstevni/6af5a183e4c23979bf0f691d/",
+   "title": "pronájem bytu 1+kk 37 m²",
+   "price": 11500,
+   "locality": "Družstevní, Zlín",
+   "id": "reality.idnes.cz:6af5a183e4c23979bf0f691d",
+   "disp": "1+kk",
+   "area": 37.0,
+   "minutes": 20,
+   "ppm": 311,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 11500
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-vetrna/6afe48fc35392c1058004847/",
+   "title": "pronájem bytu 1+kk 27 m²",
+   "price": 10400,
+   "locality": "Větrná, Zlín",
+   "id": "reality.idnes.cz:6afe48fc35392c1058004847",
+   "disp": "1+kk",
+   "area": 27.0,
+   "minutes": 20,
+   "ppm": 385,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 10400
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-smetanova/6b06e189ac627bd534005b26/",
+   "title": "pronájem bytu 2+kk 52 m²",
+   "price": 13500,
+   "locality": "Smetanova, Zlín",
+   "id": "reality.idnes.cz:6b06e189ac627bd534005b26",
+   "disp": "2+kk",
+   "area": 52.0,
+   "minutes": 20,
+   "ppm": 260,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b06e13d3aafeca0ba041f14/",
+   "title": "pronájem bytu 1+kk 30 m²",
+   "price": 9900,
+   "locality": "Devadesátá, Zlín",
+   "id": "reality.idnes.cz:6b06e13d3aafeca0ba041f14",
+   "disp": "1+kk",
+   "area": 30.0,
+   "minutes": 20,
+   "ppm": 330,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-15",
+   "history": [
+    {
+     "d": "2026-12-15",
+     "p": 9900
+    }
+   ],
+   "last_seen": "2026-12-15",
+   "active": true,
+   "dups": []
   }
  ]
 }
