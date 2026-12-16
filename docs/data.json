@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:59+01:00",
+ "generated": "2026-12-16T19:00+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,21 +26,21 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "50 nabídek",
-   "kept": 34,
+   "msg": "46 nabídek",
+   "kept": 31,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "7 nabídek",
-   "kept": 6,
+   "msg": "8 nabídek",
+   "kept": 7,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "17 nabídek",
+   "msg": "16 nabídek",
    "kept": 10,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
@@ -154,13 +154,13 @@
    "d": "2026-12-16",
    "1+kk / 1+1": {
     "n": 42,
-    "median": 11500,
-    "ppm": 344
+    "median": 11650,
+    "ppm": 345
    },
    "2+kk / 2+1": {
-    "n": 38,
+    "n": 36,
     "median": 13500,
-    "ppm": 251
+    "ppm": 247
    },
    "pokoj": {
     "n": 7,
@@ -289,7 +289,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -721,19 +721,23 @@
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-dlouha/6ae2351ca7f3bfd6b001c644/",
    "title": "pronájem bytu 2+1 56 m²",
-   "price": 12500,
+   "price": 11900,
    "locality": "Dlouhá, Zlín",
    "id": "reality.idnes.cz:6ae2351ca7f3bfd6b001c644",
    "disp": "2+1",
    "area": 56.0,
    "minutes": 20,
-   "ppm": 223,
+   "ppm": 212,
    "source": "iDNES Reality – Zlín",
    "first_seen": "2026-12-11",
    "history": [
     {
      "d": "2026-12-11",
      "p": 12500
+    },
+    {
+     "d": "2026-12-16",
+     "p": 11900
     }
    ],
    "last_seen": "2026-12-16",
@@ -985,19 +989,23 @@
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-na-ulicce/6b00250a3114832eb90b560d/",
    "title": "pronájem bytu 2+1 63 m²",
-   "price": 14000,
+   "price": 13500,
    "locality": "Na Uličce, Otrokovice",
    "id": "reality.idnes.cz:6b00250a3114832eb90b560d",
    "disp": "2+1",
    "area": 63.0,
    "minutes": 20,
-   "ppm": 222,
+   "ppm": 214,
    "source": "iDNES Reality – Otrokovice",
    "first_seen": "2026-12-11",
    "history": [
     {
      "d": "2026-12-11",
      "p": 14000
+    },
+    {
+     "d": "2026-12-16",
+     "p": 13500
     }
    ],
    "last_seen": "2026-12-16",
@@ -1686,7 +1694,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1730,7 +1738,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2197,11 +2205,11 @@
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227624383/pronajem-bytu-11-zlin-jizni-svahy-evc-zl05018.php",
-   "title": "Pronájem bytu 1+1 Zlín Jižní Svahy, ev.č. ZL05018",
+   "title": "Pronájem bytu 1+kk Zlín Jižní Svahy, ev.č. ZL05018",
    "price": 12500,
    "locality": "Zlín 760 05",
    "id": "reality.bazos.cz:227624383",
-   "disp": "1+1",
+   "disp": "1+kk",
    "area": null,
    "minutes": 25,
    "ppm": null,
@@ -2373,7 +2381,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2913,7 +2921,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2935,7 +2943,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3001,7 +3009,7 @@
     }
    ],
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3070,6 +3078,124 @@
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227541025/pronajem-byt-1kk-31-m-zlin-druzstevni.php"
+   ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227831684/pronajem-byt-21-62-m2-kromeriz-ul-havlickova.php",
+   "title": "Pronájem, byt 2+1 62 m2, Kroměříž, ul. Havlíčkova",
+   "price": 12500,
+   "locality": "Kroměříž 767 01",
+   "id": "reality.bazos.cz:227831684",
+   "disp": "2+1",
+   "area": 62.0,
+   "minutes": null,
+   "ppm": 202,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "d": "2026-12-16",
+     "p": 12500
+    }
+   ],
+   "last_seen": "2026-12-16",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227829294/pronajem-bytu-1kk-22-m-otrokovice-ul-tr-osvobozeni.php",
+   "title": "Pronájem bytu 1+kk, 22 m², Otrokovice, ul. tř. Osvobození",
+   "price": 13500,
+   "locality": "Zlín 765 02",
+   "id": "reality.bazos.cz:227829294",
+   "disp": "1+kk",
+   "area": 22.0,
+   "minutes": 20,
+   "ppm": 614,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "d": "2026-12-16",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-16",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/"
+   ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php",
+   "title": "Pronájem, byt 1+1, 34 m², Zlín, Mokrá II",
+   "price": 10000,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:227821864",
+   "disp": "1+1",
+   "area": 34.0,
+   "minutes": 20,
+   "ppm": 294,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "d": "2026-12-16",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-16",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/zlin-mokra-ii/6b224cfc1c9ce3cc490411af/"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-mokra-ii/6b224cfc1c9ce3cc490411af/",
+   "title": "pronájem bytu 1+1 34 m²",
+   "price": 10000,
+   "locality": "Mokrá II, Zlín - Mladcová",
+   "id": "reality.idnes.cz:6b224cfc1c9ce3cc490411af",
+   "disp": "1+1",
+   "area": 34.0,
+   "minutes": 25,
+   "ppm": 294,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "d": "2026-12-16",
+     "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-16",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/",
+   "title": "pronájem bytu 1+kk 22 m²",
+   "price": 13500,
+   "locality": "tř. Osvobození, Otrokovice - Kvítkovice",
+   "id": "reality.idnes.cz:6b227a7c33ba64ae070c9e6e",
+   "disp": "1+kk",
+   "area": 22.0,
+   "minutes": 20,
+   "ppm": 614,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-16",
+   "history": [
+    {
+     "d": "2026-12-16",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-16",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227829294/pronajem-bytu-1kk-22-m-otrokovice-ul-tr-osvobozeni.php"
    ]
   }
  ]
