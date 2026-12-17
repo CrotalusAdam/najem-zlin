@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:30+01:00",
+ "generated": "2026-12-17T23:50+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,8 +26,8 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "46 nabídek",
-   "kept": 32,
+   "msg": "45 nabídek",
+   "kept": 30,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -171,14 +171,14 @@
   {
    "d": "2026-12-17",
    "1+kk / 1+1": {
-    "n": 43,
-    "median": 11800,
-    "ppm": 344
+    "n": 42,
+    "median": 11850,
+    "ppm": 345
    },
    "2+kk / 2+1": {
-    "n": 36,
-    "median": 13675,
-    "ppm": 251
+    "n": 35,
+    "median": 13850,
+    "ppm": 248
    },
    "pokoj": {
     "n": 7,
@@ -509,7 +509,7 @@
     }
    ],
    "last_seen": "2026-12-17",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2966,7 +2966,7 @@
     }
    ],
    "last_seen": "2026-12-17",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {

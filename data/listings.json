@@ -308,7 +308,7 @@
    }
   ],
   "last_seen": "2026-12-17",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6af329bcb3708efd9e0ce7ae": {
@@ -2765,7 +2765,7 @@
    }
   ],
   "last_seen": "2026-12-17",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6afe48fc35392c1058004847": {
