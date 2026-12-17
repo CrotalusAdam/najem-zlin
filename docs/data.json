@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T06:58+01:00",
+ "generated": "2026-12-17T14:15+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,7 +26,7 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "47 nabídek",
+   "msg": "46 nabídek",
    "kept": 32,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
@@ -171,14 +171,14 @@
   {
    "d": "2026-12-17",
    "1+kk / 1+1": {
-    "n": 44,
-    "median": 11650,
-    "ppm": 345
+    "n": 43,
+    "median": 11800,
+    "ppm": 344
    },
    "2+kk / 2+1": {
-    "n": 35,
-    "median": 13500,
-    "ppm": 248
+    "n": 36,
+    "median": 13675,
+    "ppm": 251
    },
    "pokoj": {
     "n": 7,
@@ -1666,7 +1666,7 @@
     }
    ],
    "last_seen": "2026-12-17",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1688,10 +1688,8 @@
     }
    ],
    "last_seen": "2026-12-17",
-   "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227800252/pronajem-bytu-1kk-s-vyhrazenym-parkovacim-stanim-uherske-h.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227540330/pronajem-bytu-2kk-35-m-zlin-priluky-evc-14607.php",
@@ -3097,9 +3095,7 @@
    ],
    "last_seen": "2026-12-17",
    "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227541025/pronajem-byt-1kk-31-m-zlin-druzstevni.php"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227831684/pronajem-byt-21-62-m2-kromeriz-ul-havlickova.php",
@@ -3268,6 +3264,50 @@
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
     "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php"
    ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227870572/pronajem-bytu-2kk-v-rd-havrice-uhersky-brod.php",
+   "title": "Pronájem bytu 2+kk v RD, Havřice - Uherský Brod",
+   "price": 14300,
+   "locality": "Uherské Hradiště 688 01",
+   "id": "reality.bazos.cz:227870572",
+   "disp": "2+kk",
+   "area": 50.0,
+   "minutes": null,
+   "ppm": 286,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-17",
+   "history": [
+    {
+     "d": "2026-12-17",
+     "p": 14300
+    }
+   ],
+   "last_seen": "2026-12-17",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227867596/pronajem-vybaveneho-bytu-11-45-m-luhacovice.php",
+   "title": "Pronájem vybaveného bytu 1+1, 45 m² – Luhačovice",
+   "price": 8500,
+   "locality": "Zlín 763 26",
+   "id": "reality.bazos.cz:227867596",
+   "disp": "1+1",
+   "area": 45.0,
+   "minutes": 20,
+   "ppm": 189,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-17",
+   "history": [
+    {
+     "d": "2026-12-17",
+     "p": 8500
+    }
+   ],
+   "last_seen": "2026-12-17",
+   "active": true,
+   "dups": []
   }
  ]
 }
