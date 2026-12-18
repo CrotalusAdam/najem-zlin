@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:18+01:00",
+ "generated": "2026-12-18T22:10+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 36,
+   "kept": 37,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -33,14 +33,14 @@
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "7 nabídek",
-   "kept": 6,
+   "msg": "8 nabídek",
+   "kept": 7,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "16 nabídek",
+   "msg": "17 nabídek",
    "kept": 9,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
@@ -194,9 +194,9 @@
     "ppm": 343
    },
    "2+kk / 2+1": {
-    "n": 33,
-    "median": 13850,
-    "ppm": 248
+    "n": 35,
+    "median": 13900,
+    "ppm": 246
    },
    "pokoj": {
     "n": 6,
@@ -3440,6 +3440,54 @@
    "last_seen": "2026-12-18",
    "active": true,
    "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php",
+   "title": "Pronájem bytu 2+1 64 m², Otrokovice - Kvítkovice",
+   "price": 15000,
+   "locality": "Zlín 765 02",
+   "id": "reality.bazos.cz:227920301",
+   "disp": "2+1",
+   "area": 64.0,
+   "minutes": 20,
+   "ppm": 234,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "d": "2026-12-18",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-18",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/",
+   "title": "pronájem bytu 2+1 64 m²",
+   "price": 15000,
+   "locality": "SNP, Otrokovice - Kvítkovice",
+   "id": "reality.idnes.cz:6b2586bca5d67d66520ac61b",
+   "disp": "2+1",
+   "area": 64.0,
+   "minutes": 20,
+   "ppm": 234,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "d": "2026-12-18",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-18",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
+   ]
   }
  ]
 }

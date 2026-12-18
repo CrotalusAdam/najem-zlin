@@ -3221,5 +3221,53 @@
   "last_seen": "2026-12-18",
   "active": true,
   "dups": []
+ },
+ "reality.bazos.cz:227920301": {
+  "url": "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php",
+  "title": "Pronájem bytu 2+1 64 m², Otrokovice - Kvítkovice",
+  "price": 15000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:227920301",
+  "disp": "2+1",
+  "area": 64.0,
+  "minutes": 20,
+  "ppm": 234,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": [
+   "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/"
+  ]
+ },
+ "reality.idnes.cz:6b2586bca5d67d66520ac61b": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/",
+  "title": "pronájem bytu 2+1 64 m²",
+  "price": 15000,
+  "locality": "SNP, Otrokovice - Kvítkovice",
+  "id": "reality.idnes.cz:6b2586bca5d67d66520ac61b",
+  "disp": "2+1",
+  "area": 64.0,
+  "minutes": 20,
+  "ppm": 234,
+  "source": "iDNES Reality – Otrokovice",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": [
+   "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
+  ]
  }
 }
