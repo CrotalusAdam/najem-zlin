@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:24+01:00",
+ "generated": "2026-12-18T10:42+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -33,8 +33,8 @@
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "8 nabídek",
-   "kept": 7,
+   "msg": "7 nabídek",
+   "kept": 6,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
   {
@@ -194,9 +194,9 @@
     "ppm": 345
    },
    "2+kk / 2+1": {
-    "n": 35,
-    "median": 13850,
-    "ppm": 248
+    "n": 34,
+    "median": 13875,
+    "ppm": 251
    },
    "pokoj": {
     "n": 7,
@@ -1019,7 +1019,7 @@
     }
    ],
    "last_seen": "2026-12-18",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2531,7 +2531,7 @@
     }
    ],
    "last_seen": "2026-12-18",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3325,6 +3325,28 @@
     {
      "d": "2026-12-17",
      "p": 8500
+    }
+   ],
+   "last_seen": "2026-12-18",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227899286/pronajem-bytu-11-34-m-uherske-hradiste-ul-pod-svahy.php",
+   "title": "Pronájem bytu 1+1, 34 m², Uherské Hradiště, ul. Pod Svahy",
+   "price": 11000,
+   "locality": "Uherské Hradiště 686 01",
+   "id": "reality.bazos.cz:227899286",
+   "disp": "1+1",
+   "area": 34.0,
+   "minutes": null,
+   "ppm": 324,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-18",
+   "history": [
+    {
+     "d": "2026-12-18",
+     "p": 11000
     }
    ],
    "last_seen": "2026-12-18",

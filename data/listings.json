@@ -800,7 +800,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b00250a3114832eb90b560d": {
@@ -2312,7 +2312,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b200767368fc03cea00b510": {
@@ -3106,6 +3106,28 @@
    {
     "d": "2026-12-17",
     "p": 8500
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:227899286": {
+  "url": "https://reality.bazos.cz/inzerat/227899286/pronajem-bytu-11-34-m-uherske-hradiste-ul-pod-svahy.php",
+  "title": "Pronájem bytu 1+1, 34 m², Uherské Hradiště, ul. Pod Svahy",
+  "price": 11000,
+  "locality": "Uherské Hradiště 686 01",
+  "id": "reality.bazos.cz:227899286",
+  "disp": "1+1",
+  "area": 34.0,
+  "minutes": null,
+  "ppm": 324,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 11000
    }
   ],
   "last_seen": "2026-12-18",
