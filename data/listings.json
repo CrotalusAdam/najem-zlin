@@ -1403,7 +1403,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227258807": {
@@ -1425,7 +1425,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227552931": {
@@ -1447,7 +1447,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227543658": {
@@ -1997,7 +1997,7 @@
    }
   ],
   "last_seen": "2026-12-18",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:225639932": {
@@ -2764,8 +2764,8 @@
     "p": 11500
    }
   ],
-  "last_seen": "2026-12-17",
-  "active": false,
+  "last_seen": "2026-12-18",
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6afe48fc35392c1058004847": {
@@ -3128,6 +3128,94 @@
    {
     "d": "2026-12-18",
     "p": 11000
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:227915248": {
+  "url": "https://reality.bazos.cz/inzerat/227915248/1kk-v-1et-js-klidna-a-pekna-lokalita-zlina-castecne-zar.php",
+  "title": "1+kk v 1.et JS - klidná a pěkná lokalita Zlína, částečně zař",
+  "price": 12700,
+  "locality": "Zlín 760 05",
+  "id": "reality.bazos.cz:227915248",
+  "disp": "1+kk",
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 12700
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:227909217": {
+  "url": "https://reality.bazos.cz/inzerat/227909217/pronajem-zrekonstruovaneho-bytu-1kk-27-m-uherske-hradist.php",
+  "title": "Pronájem zrekonstruovaného bytu 1+kk, 27 m², Uherské Hradišt",
+  "price": 8500,
+  "locality": "Uherské Hradiště 686 01",
+  "id": "reality.bazos.cz:227909217",
+  "disp": "1+kk",
+  "area": 27.0,
+  "minutes": null,
+  "ppm": 315,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 8500
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:227907810": {
+  "url": "https://reality.bazos.cz/inzerat/227907810/podnajem-bytu-11-kromeriz.php",
+  "title": "podnájem bytu 1+1 Kroměříž",
+  "price": 14000,
+  "locality": "Kroměříž 768 24",
+  "id": "reality.bazos.cz:227907810",
+  "disp": "1+1",
+  "area": null,
+  "minutes": null,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 14000
+   }
+  ],
+  "last_seen": "2026-12-18",
+  "active": true,
+  "dups": []
+ },
+ "reality.idnes.cz:6b255672251629e6c3011c86": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-druzstevni/6b255672251629e6c3011c86/",
+  "title": "pronájem bytu 1+kk 33 m²",
+  "price": 12700,
+  "locality": "Družstevní, Zlín",
+  "id": "reality.idnes.cz:6b255672251629e6c3011c86",
+  "disp": "1+kk",
+  "area": 33.0,
+  "minutes": 20,
+  "ppm": 385,
+  "source": "iDNES Reality – Zlín",
+  "first_seen": "2026-12-18",
+  "history": [
+   {
+    "d": "2026-12-18",
+    "p": 12700
    }
   ],
   "last_seen": "2026-12-18",
