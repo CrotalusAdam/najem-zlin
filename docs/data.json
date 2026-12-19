@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:43+01:00",
+ "generated": "2026-12-19T22:24+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -40,8 +40,8 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "16 nabídek",
-   "kept": 8,
+   "msg": "15 nabídek",
+   "kept": 7,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -212,8 +212,8 @@
     "ppm": 343
    },
    "2+kk / 2+1": {
-    "n": 34,
-    "median": 14100,
+    "n": 33,
+    "median": 14300,
     "ppm": 246
    },
    "pokoj": {
@@ -1319,7 +1319,7 @@
     }
    ],
    "last_seen": "2026-12-19",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
