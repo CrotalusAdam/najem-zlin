@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:18+01:00",
+ "generated": "2026-12-19T14:17+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -40,8 +40,8 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "17 nabídek",
-   "kept": 9,
+   "msg": "16 nabídek",
+   "kept": 8,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -212,8 +212,8 @@
     "ppm": 343
    },
    "2+kk / 2+1": {
-    "n": 35,
-    "median": 13900,
+    "n": 34,
+    "median": 14100,
     "ppm": 246
    },
    "pokoj": {
@@ -1192,7 +1192,7 @@
     }
    ],
    "last_seen": "2026-12-19",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1596,7 +1596,7 @@
     }
    ],
    "last_seen": "2026-12-19",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3502,6 +3502,28 @@
    "dups": [
     "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
    ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227946170/pronajem-bytu-1kk-36-m-zlin-mladcova-zarizeny-od-uno.php",
+   "title": "Pronájem bytu 1+kk, 36 m², Zlín – Mladcová, zařízený, od úno",
+   "price": 9000,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:227946170",
+   "disp": "1+kk",
+   "area": 36.0,
+   "minutes": 25,
+   "ppm": 250,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "d": "2026-12-19",
+     "p": 9000
+    }
+   ],
+   "last_seen": "2026-12-19",
+   "active": true,
+   "dups": []
   }
  ]
 }

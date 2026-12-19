@@ -955,7 +955,7 @@
    }
   ],
   "last_seen": "2026-12-19",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "www.bezrealitky.cz:627332": {
@@ -1359,7 +1359,7 @@
    }
   ],
   "last_seen": "2026-12-19",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227586783": {
@@ -3265,5 +3265,27 @@
   "dups": [
    "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
   ]
+ },
+ "reality.bazos.cz:227946170": {
+  "url": "https://reality.bazos.cz/inzerat/227946170/pronajem-bytu-1kk-36-m-zlin-mladcova-zarizeny-od-uno.php",
+  "title": "Pronájem bytu 1+kk, 36 m², Zlín – Mladcová, zařízený, od úno",
+  "price": 9000,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:227946170",
+  "disp": "1+kk",
+  "area": 36.0,
+  "minutes": 25,
+  "ppm": 250,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-19",
+  "history": [
+   {
+    "d": "2026-12-19",
+    "p": 9000
+   }
+  ],
+  "last_seen": "2026-12-19",
+  "active": true,
+  "dups": []
  }
 }
