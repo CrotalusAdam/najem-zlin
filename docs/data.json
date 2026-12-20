@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:26+01:00",
+ "generated": "2026-12-20T19:29+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -226,8 +226,8 @@
    "d": "2026-12-20",
    "1+kk / 1+1": {
     "n": 44,
-    "median": 11850,
-    "ppm": 344
+    "median": 11900,
+    "ppm": 350
    },
    "2+kk / 2+1": {
     "n": 34,
@@ -2409,7 +2409,7 @@
     }
    ],
    "last_seen": "2026-12-20",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3590,6 +3590,28 @@
    "dups": [
     "https://reality.bazos.cz/inzerat/227973280/pronajem-bytu-21-57-m-otrokovice-evc-n10176.php"
    ]
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227988011/pronajem-byty-11-31-m-uherske-hradiste-evc-03734.php",
+   "title": "Pronájem, Byty 1+1, 31 m² - Uherské Hradiště, ev.č. 03734",
+   "price": 12800,
+   "locality": "Uherské Hradiště 686 01",
+   "id": "reality.bazos.cz:227988011",
+   "disp": "1+1",
+   "area": 31.0,
+   "minutes": null,
+   "ppm": 413,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-20",
+   "history": [
+    {
+     "d": "2026-12-20",
+     "p": 12800
+    }
+   ],
+   "last_seen": "2026-12-20",
+   "active": true,
+   "dups": []
   }
  ]
 }
