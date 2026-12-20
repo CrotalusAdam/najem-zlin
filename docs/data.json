@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:27+01:00",
+ "generated": "2026-12-20T14:26+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -33,8 +33,8 @@
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "8 nabídek",
-   "kept": 7,
+   "msg": "9 nabídek",
+   "kept": 8,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
   {
@@ -225,14 +225,14 @@
   {
    "d": "2026-12-20",
    "1+kk / 1+1": {
-    "n": 45,
-    "median": 11800,
-    "ppm": 343
+    "n": 44,
+    "median": 11850,
+    "ppm": 344
    },
    "2+kk / 2+1": {
-    "n": 32,
-    "median": 14100,
-    "ppm": 247
+    "n": 34,
+    "median": 14000,
+    "ppm": 246
    },
    "pokoj": {
     "n": 6,
@@ -1570,7 +1570,7 @@
     }
    ],
    "last_seen": "2026-12-20",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3542,6 +3542,54 @@
    "last_seen": "2026-12-20",
    "active": true,
    "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/227973280/pronajem-bytu-21-57-m-otrokovice-evc-n10176.php",
+   "title": "Pronájem bytu 2+1 57 m², Otrokovice, ev.č. N10176",
+   "price": 14000,
+   "locality": "Zlín 765 02",
+   "id": "reality.bazos.cz:227973280",
+   "disp": "2+1",
+   "area": 57.0,
+   "minutes": 20,
+   "ppm": 246,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-20",
+   "history": [
+    {
+     "d": "2026-12-20",
+     "p": 14000
+    }
+   ],
+   "last_seen": "2026-12-20",
+   "active": true,
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b2798eba265edd9ef0a2887/"
+   ]
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b2798eba265edd9ef0a2887/",
+   "title": "pronájem bytu 2+1 57 m²",
+   "price": 14000,
+   "locality": "J. Jabůrkové, Otrokovice",
+   "id": "reality.idnes.cz:6b2798eba265edd9ef0a2887",
+   "disp": "2+1",
+   "area": 57.0,
+   "minutes": 20,
+   "ppm": 246,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-20",
+   "history": [
+    {
+     "d": "2026-12-20",
+     "p": 14000
+    }
+   ],
+   "last_seen": "2026-12-20",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227973280/pronajem-bytu-21-57-m-otrokovice-evc-n10176.php"
+   ]
   }
  ]
 }

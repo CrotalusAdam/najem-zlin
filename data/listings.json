@@ -1315,7 +1315,7 @@
    }
   ],
   "last_seen": "2026-12-20",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227618725": {
@@ -3287,5 +3287,53 @@
   "last_seen": "2026-12-20",
   "active": true,
   "dups": []
+ },
+ "reality.bazos.cz:227973280": {
+  "url": "https://reality.bazos.cz/inzerat/227973280/pronajem-bytu-21-57-m-otrokovice-evc-n10176.php",
+  "title": "Pronájem bytu 2+1 57 m², Otrokovice, ev.č. N10176",
+  "price": 14000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:227973280",
+  "disp": "2+1",
+  "area": 57.0,
+  "minutes": 20,
+  "ppm": 246,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-20",
+  "history": [
+   {
+    "d": "2026-12-20",
+    "p": 14000
+   }
+  ],
+  "last_seen": "2026-12-20",
+  "active": true,
+  "dups": [
+   "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b2798eba265edd9ef0a2887/"
+  ]
+ },
+ "reality.idnes.cz:6b2798eba265edd9ef0a2887": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-j-jaburkove/6b2798eba265edd9ef0a2887/",
+  "title": "pronájem bytu 2+1 57 m²",
+  "price": 14000,
+  "locality": "J. Jabůrkové, Otrokovice",
+  "id": "reality.idnes.cz:6b2798eba265edd9ef0a2887",
+  "disp": "2+1",
+  "area": 57.0,
+  "minutes": 20,
+  "ppm": 246,
+  "source": "iDNES Reality – Otrokovice",
+  "first_seen": "2026-12-20",
+  "history": [
+   {
+    "d": "2026-12-20",
+    "p": 14000
+   }
+  ],
+  "last_seen": "2026-12-20",
+  "active": true,
+  "dups": [
+   "https://reality.bazos.cz/inzerat/227973280/pronajem-bytu-21-57-m-otrokovice-evc-n10176.php"
+  ]
  }
 }
