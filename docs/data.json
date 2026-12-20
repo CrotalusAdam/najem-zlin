@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:29+01:00",
+ "generated": "2026-12-20T23:28+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 35,
+   "kept": 34,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -33,7 +33,7 @@
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "9 nabídek",
+   "msg": "10 nabídek",
    "kept": 8,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
@@ -225,9 +225,9 @@
   {
    "d": "2026-12-20",
    "1+kk / 1+1": {
-    "n": 44,
+    "n": 43,
     "median": 11900,
-    "ppm": 350
+    "ppm": 355
    },
    "2+kk / 2+1": {
     "n": 34,
@@ -1548,7 +1548,7 @@
     }
    ],
    "last_seen": "2026-12-20",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
