@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:24+01:00",
+ "generated": "2026-12-20T02:02+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 36,
+   "kept": 35,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -221,6 +221,24 @@
     "median": 5100,
     "ppm": 310
    }
+  },
+  {
+   "d": "2026-12-20",
+   "1+kk / 1+1": {
+    "n": 45,
+    "median": 11800,
+    "ppm": 343
+   },
+   "2+kk / 2+1": {
+    "n": 32,
+    "median": 14100,
+    "ppm": 247
+   },
+   "pokoj": {
+    "n": 6,
+    "median": 5100,
+    "ppm": 310
+   }
   }
  ],
  "benchmarks": [
@@ -254,7 +272,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -320,7 +338,7 @@
      "p": 11800
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -474,7 +492,7 @@
      "p": 15600
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -566,7 +584,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227022484/pronajem-moderniho-bytu-21-54-m-po-kompletni-rekonstrukc.php"
@@ -612,7 +630,7 @@
      "p": 13000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -634,7 +652,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227741608/21-na-honech-pekna-a-klidna-lokalita-evc-zl04939.php"
@@ -680,7 +698,7 @@
      "p": 12800
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -702,7 +720,7 @@
      "p": 5800
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -724,7 +742,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -746,7 +764,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -768,7 +786,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -794,7 +812,7 @@
      "p": 11900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -816,7 +834,7 @@
      "p": 13850
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -838,7 +856,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -882,7 +900,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -904,7 +922,7 @@
      "p": 10500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -948,7 +966,7 @@
      "p": 10150
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -970,7 +988,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -992,7 +1010,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1062,7 +1080,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1087,7 +1105,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1112,7 +1130,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1216,7 +1234,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin"
@@ -1243,7 +1261,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1268,7 +1286,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1343,7 +1361,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici"
@@ -1417,7 +1435,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1461,7 +1479,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1483,7 +1501,7 @@
      "p": 14300
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1505,7 +1523,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin/6af329bcb3708efd9e0ce7ae/"
@@ -1529,7 +1547,7 @@
      "p": 11500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1551,7 +1569,7 @@
      "p": 11500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -1574,7 +1592,7 @@
     }
    ],
    "last_seen": "2026-12-19",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2145,7 +2163,7 @@
      "p": 14000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2167,7 +2185,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2189,7 +2207,7 @@
      "p": 4000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2211,7 +2229,7 @@
      "p": 8000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2255,7 +2273,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2277,7 +2295,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2324,7 +2342,7 @@
      "p": 13000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2346,7 +2364,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2390,7 +2408,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2456,7 +2474,7 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2478,7 +2496,7 @@
      "p": 14800
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2500,7 +2518,7 @@
      "p": 14500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2522,7 +2540,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-na-honech-ii/6ad2052f2ab50cdafc0022be/"
@@ -2568,7 +2586,7 @@
      "p": 6500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2590,7 +2608,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2612,7 +2630,7 @@
      "p": 11900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2634,7 +2652,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-hrncirska/6b096ff94bcaf48d1a0b31e5/"
@@ -2658,7 +2676,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2680,7 +2698,7 @@
      "p": 10900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2702,7 +2720,7 @@
      "p": 4400
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2724,7 +2742,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-padelky-ix/6b210e3d095b351f82052a1d/"
@@ -2748,7 +2766,7 @@
      "p": 10500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2770,7 +2788,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2792,7 +2810,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2814,7 +2832,7 @@
      "p": 4400
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2836,7 +2854,7 @@
      "p": 15500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227784426/pronajem-21-59-m-zlin-padelky-volny-ihned.php"
@@ -2860,7 +2878,7 @@
      "p": 11900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2882,7 +2900,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227016704/pronajem-byt-2kk-82-m2-zlin-ul-hrncirska-evc-03713.php"
@@ -2906,7 +2924,7 @@
      "p": 14900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php",
@@ -2931,7 +2949,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2975,7 +2993,7 @@
      "p": 10990
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -2997,7 +3015,7 @@
      "p": 11500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3019,7 +3037,7 @@
      "p": 10400
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3041,7 +3059,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3085,7 +3103,7 @@
      "p": 13900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3107,7 +3125,7 @@
      "p": 14900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3129,7 +3147,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3151,7 +3169,7 @@
      "p": 12500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3173,7 +3191,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/"
@@ -3197,7 +3215,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-mokra-ii/6b224cfc1c9ce3cc490411af/"
@@ -3221,7 +3239,7 @@
      "p": 10000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php"
@@ -3245,7 +3263,7 @@
      "p": 13500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227829294/pronajem-bytu-1kk-22-m-otrokovice-ul-tr-osvobozeni.php"
@@ -3269,7 +3287,7 @@
      "p": 14900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
@@ -3294,7 +3312,7 @@
      "p": 14900
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
@@ -3319,7 +3337,7 @@
      "p": 14300
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3341,7 +3359,7 @@
      "p": 8500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3363,7 +3381,7 @@
      "p": 11000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3385,7 +3403,7 @@
      "p": 12700
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3407,7 +3425,7 @@
      "p": 8500
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3429,7 +3447,7 @@
      "p": 14000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3451,7 +3469,7 @@
      "p": 12700
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   },
@@ -3473,7 +3491,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/"
@@ -3497,7 +3515,7 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": [
     "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
@@ -3521,7 +3539,7 @@
      "p": 9000
     }
    ],
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "dups": []
   }
