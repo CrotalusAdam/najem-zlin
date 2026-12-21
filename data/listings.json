@@ -242,7 +242,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b16eb8e14c833a7080ef805": {
@@ -403,9 +403,7 @@
   ],
   "last_seen": "2026-12-21",
   "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227741608/21-na-honech-pekna-a-klidna-lokalita-evc-zl04939.php"
-  ]
+  "dups": []
  },
  "reality.idnes.cz:6afb01b9e57d81ee33070256": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-kriby/6afb01b9e57d81ee33070256/",
@@ -881,7 +879,9 @@
   ],
   "last_seen": "2026-12-21",
   "active": true,
-  "dups": []
+  "dups": [
+   "https://reality.bazos.cz/inzerat/228033476/nabizim-k-dlouhodobemu-pronajmu-byt-1kk-ve-zline.php"
+  ]
  },
  "www.bezrealitky.cz:639037": {
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/639037-nabidka-pronajem-bytu-palackeho-bystrice-pod-hostynem",
@@ -1251,7 +1251,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227022484": {
@@ -2045,7 +2045,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b1bfc5c02b4feee0306306c": {
@@ -2114,7 +2114,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b040b0013e30e999905f03e": {
@@ -2268,7 +2268,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227741608": {
@@ -2290,10 +2290,8 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-na-honech-ii/6ad2052f2ab50cdafc0022be/"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.bazos.cz:227739345": {
   "url": "https://reality.bazos.cz/inzerat/227739345/pronajem-bytu-11-34-m-uherske-hradiste-ul-pod-svahy.php",
@@ -2897,7 +2895,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227831684": {
@@ -2965,10 +2963,8 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-mokra-ii/6b224cfc1c9ce3cc490411af/"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.idnes.cz:6b224cfc1c9ce3cc490411af": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-mokra-ii/6b224cfc1c9ce3cc490411af/",
@@ -2989,10 +2985,8 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.idnes.cz:6b227a7c33ba64ae070c9e6e": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/",
@@ -3356,6 +3350,184 @@
    {
     "d": "2026-12-20",
     "p": 12800
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228033476": {
+  "url": "https://reality.bazos.cz/inzerat/228033476/nabizim-k-dlouhodobemu-pronajmu-byt-1kk-ve-zline.php",
+  "title": "Nabízím k dlouhodobému pronájmu byt 1+kk Ve Zlíně",
+  "price": 12000,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:228033476",
+  "disp": "1+kk",
+  "area": 37.0,
+  "minutes": 20,
+  "ppm": 324,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 12000
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": [
+   "https://www.bezrealitky.cz/nemovitosti-byty-domy/614885-nabidka-pronajem-bytu-zelinova-zlin"
+  ]
+ },
+ "reality.bazos.cz:228031225": {
+  "url": "https://reality.bazos.cz/inzerat/228031225/pronajem-byt-2kk-57-m2-uherske-hradiste-ulice-zahradky.php",
+  "title": "Pronájem, byt 2+kk, 57 m2, Uherské Hradiště, ulice Zahrádky",
+  "price": 15000,
+  "locality": "Uherské Hradiště 686 06",
+  "id": "reality.bazos.cz:228031225",
+  "disp": "2+kk",
+  "area": 57.0,
+  "minutes": null,
+  "ppm": 263,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228028758": {
+  "url": "https://reality.bazos.cz/inzerat/228028758/pronajem-vybaveneho-bytu-1kk-8patro.php",
+  "title": "Pronájem vybaveného bytu 1+kk, 8.patro",
+  "price": 13000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228028758",
+  "disp": "1+kk",
+  "area": 29.0,
+  "minutes": 20,
+  "ppm": 448,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 13000
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228028190": {
+  "url": "https://reality.bazos.cz/inzerat/228028190/nabizime-pronajem-bytu-1kk-29-m2-v-otrokovicich.php",
+  "title": "Nabízíme pronájem bytu 1+kk, 29 m2 v Otrokovicích",
+  "price": 11800,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228028190",
+  "disp": "1+kk",
+  "area": 29.0,
+  "minutes": 20,
+  "ppm": 407,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 11800
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228024731": {
+  "url": "https://reality.bazos.cz/inzerat/228024731/najem-11-nivy-i-zlin.php",
+  "title": "NÁJEM 1+1 NIVY I, ZLÍN",
+  "price": 9470,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:228024731",
+  "disp": "1+1",
+  "area": 46.0,
+  "minutes": 20,
+  "ppm": 206,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 9470
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228021727": {
+  "url": "https://reality.bazos.cz/inzerat/228021727/pronajem-bytu-1kk-v-otrokovicich.php",
+  "title": "Pronájem bytu 1+kk v Otrokovicích",
+  "price": 11000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228021727",
+  "disp": "1+kk",
+  "area": 29.0,
+  "minutes": 20,
+  "ppm": 379,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 11000
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228019020": {
+  "url": "https://reality.bazos.cz/inzerat/228019020/11-otrokovice-obchodni-balkon-od-brezna-evc-zl04985.php",
+  "title": "1+1 Otrokovice - Obchodní, balkon, od března, ev.č. ZL04985",
+  "price": 10000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228019020",
+  "disp": "1+1",
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 10000
+   }
+  ],
+  "last_seen": "2026-12-21",
+  "active": true,
+  "dups": []
+ },
+ "reality.idnes.cz:6b28f1d5e8bd2570c40eb957": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-obchodni/6b28f1d5e8bd2570c40eb957/",
+  "title": "pronájem bytu 1+1 35 m²",
+  "price": 10000,
+  "locality": "Obchodní, Otrokovice",
+  "id": "reality.idnes.cz:6b28f1d5e8bd2570c40eb957",
+  "disp": "1+1",
+  "area": 35.0,
+  "minutes": 20,
+  "ppm": 286,
+  "source": "iDNES Reality – Otrokovice",
+  "first_seen": "2026-12-21",
+  "history": [
+   {
+    "d": "2026-12-21",
+    "p": 10000
    }
   ],
   "last_seen": "2026-12-21",
