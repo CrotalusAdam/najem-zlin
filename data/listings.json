@@ -68,19 +68,23 @@
  "reality.idnes.cz:6b094c87a10b01b31f06a511": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-sevcovska/6b094c87a10b01b31f06a511/",
   "title": "pronájem bytu 1+1 42 m²",
-  "price": 11800,
+  "price": 11000,
   "locality": "Ševcovská, Zlín",
   "id": "reality.idnes.cz:6b094c87a10b01b31f06a511",
   "disp": "1+1",
   "area": 42.0,
   "minutes": 20,
-  "ppm": 281,
+  "ppm": 262,
   "source": "iDNES Reality – Zlín",
   "first_seen": "2026-12-11",
   "history": [
    {
     "d": "2026-12-11",
     "p": 11800
+   },
+   {
+    "d": "2026-12-21",
+    "p": 11000
    }
   ],
   "last_seen": "2026-12-21",
@@ -734,7 +738,7 @@
    }
   ],
   "last_seen": "2026-12-21",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b0d606270cdd8553804a7f2": {
