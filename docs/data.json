@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:51+01:00",
+ "generated": "2026-12-22T23:02+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 33,
+   "kept": 32,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -40,8 +40,8 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "14 nabídek",
-   "kept": 7,
+   "msg": "15 nabídek",
+   "kept": 8,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -261,9 +261,9 @@
   {
    "d": "2026-12-22",
    "1+kk / 1+1": {
-    "n": 41,
-    "median": 11900,
-    "ppm": 359
+    "n": 42,
+    "median": 11850,
+    "ppm": 356
    },
    "2+kk / 2+1": {
     "n": 33,
@@ -271,8 +271,8 @@
     "ppm": 245
    },
    "pokoj": {
-    "n": 6,
-    "median": 5100,
+    "n": 5,
+    "median": 5800,
     "ppm": 310
    }
   }
@@ -2755,7 +2755,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3915,6 +3915,31 @@
    "dups": [
     "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php"
    ]
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101463-nabidka-pronajem-bytu-nam-t-g-masaryka-zlin",
+   "title": "GARSONIERA",
+   "price": 5500,
+   "area": 35.0,
+   "lat": 49.221017,
+   "lon": 17.6658612,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1101463",
+   "disp": "1+kk",
+   "minutes": null,
+   "km": 1.1,
+   "ppm": 157,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "p": 5500
+    }
+   ],
+   "last_seen": "2026-12-22",
+   "active": true,
+   "dups": []
   }
  ]
 }

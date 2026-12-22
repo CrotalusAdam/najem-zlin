@@ -2464,7 +2464,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227784426": {
@@ -3624,5 +3624,30 @@
   "dups": [
    "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php"
   ]
+ },
+ "www.bezrealitky.cz:1101463": {
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101463-nabidka-pronajem-bytu-nam-t-g-masaryka-zlin",
+  "title": "GARSONIERA",
+  "price": 5500,
+  "area": 35.0,
+  "lat": 49.221017,
+  "lon": 17.6658612,
+  "locality": "",
+  "id": "www.bezrealitky.cz:1101463",
+  "disp": "1+kk",
+  "minutes": null,
+  "km": 1.1,
+  "ppm": 157,
+  "source": "Bezrealitky",
+  "first_seen": "2026-12-22",
+  "history": [
+   {
+    "d": "2026-12-22",
+    "p": 5500
+   }
+  ],
+  "last_seen": "2026-12-22",
+  "active": true,
+  "dups": []
  }
 }
