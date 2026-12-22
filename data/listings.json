@@ -109,8 +109,8 @@
     "p": 12400
    }
   ],
-  "last_seen": "2026-12-16",
-  "active": false,
+  "last_seen": "2026-12-22",
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6b1953e0c12653f63001cac7": {
@@ -402,7 +402,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6afb01b9e57d81ee33070256": {
@@ -985,9 +985,7 @@
   ],
   "last_seen": "2026-12-22",
   "active": true,
-  "dups": [
-   "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin"
-  ]
+  "dups": []
  },
  "www.bezrealitky.cz:1096137": {
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1096137-nabidka-pronajem-bytu-hlavni-zubri",
@@ -1111,10 +1109,8 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
-  "dups": [
-   "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici"
-  ]
+  "active": false,
+  "dups": []
  },
  "www.bezrealitky.cz:1090793": {
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1090793-nabidka-pronajem-bytu-partyzanska-roznov-pod-radhostem",
@@ -1229,7 +1225,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227445090": {
@@ -2224,7 +2220,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227750092": {
@@ -2356,7 +2352,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227785119": {
@@ -2514,7 +2510,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b213543821f51e53505ed83": {
@@ -2741,7 +2737,7 @@
    }
   ],
   "last_seen": "2026-12-22",
-  "active": false,
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6af5a183e4c23979bf0f691d": {
@@ -3555,5 +3551,78 @@
   "last_seen": "2026-12-22",
   "active": true,
   "dups": []
+ },
+ "reality.bazos.cz:228064944": {
+  "url": "https://reality.bazos.cz/inzerat/228064944/pronajem-bytu-21-64-m-otrokovice-evc-14615.php",
+  "title": "Pronájem bytu 2+1 64 m², Otrokovice, ev.č. 14615",
+  "price": 13500,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228064944",
+  "disp": "2+1",
+  "area": 64.0,
+  "minutes": 20,
+  "ppm": 211,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-22",
+  "history": [
+   {
+    "d": "2026-12-22",
+    "p": 13500
+   }
+  ],
+  "last_seen": "2026-12-22",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228062331": {
+  "url": "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php",
+  "title": "Zrekonstruovaný byt 2+kk se zahrádkou a parkovacím stáním -",
+  "price": 15000,
+  "locality": "Uherské Hradiště 688 01",
+  "id": "reality.bazos.cz:228062331",
+  "disp": "2+kk",
+  "area": 68.0,
+  "minutes": null,
+  "ppm": 221,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-22",
+  "history": [
+   {
+    "d": "2026-12-22",
+    "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-22",
+  "active": true,
+  "dups": [
+   "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101434-nabidka-pronajem-bytu-u-zastavky-uhersky-brod"
+  ]
+ },
+ "www.bezrealitky.cz:1101434": {
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101434-nabidka-pronajem-bytu-u-zastavky-uhersky-brod",
+  "title": "DISP_2_KK",
+  "price": 15000,
+  "area": 68.0,
+  "lat": 49.0317125,
+  "lon": 17.62357,
+  "locality": "",
+  "id": "www.bezrealitky.cz:1101434",
+  "disp": "2+kk",
+  "minutes": null,
+  "km": 21.9,
+  "ppm": 221,
+  "source": "Bezrealitky",
+  "first_seen": "2026-12-22",
+  "history": [
+   {
+    "d": "2026-12-22",
+    "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-22",
+  "active": true,
+  "dups": [
+   "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php"
+  ]
  }
 }

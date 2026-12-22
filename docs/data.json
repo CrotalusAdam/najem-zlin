@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:59+01:00",
+ "generated": "2026-12-22T17:51+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -13,7 +13,7 @@
    "name": "Bazoš – byty",
    "status": "ok",
    "msg": "40 nabídek",
-   "kept": 34,
+   "kept": 33,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -261,14 +261,14 @@
   {
    "d": "2026-12-22",
    "1+kk / 1+1": {
-    "n": 43,
+    "n": 41,
     "median": 11900,
-    "ppm": 356
+    "ppm": 359
    },
    "2+kk / 2+1": {
-    "n": 31,
+    "n": 33,
     "median": 13850,
-    "ppm": 246
+    "ppm": 245
    },
    "pokoj": {
     "n": 6,
@@ -400,8 +400,8 @@
      "p": 12400
     }
    ],
-   "last_seen": "2026-12-16",
-   "active": false,
+   "last_seen": "2026-12-22",
+   "active": true,
    "dups": []
   },
   {
@@ -693,7 +693,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1276,9 +1276,7 @@
    ],
    "last_seen": "2026-12-22",
    "active": true,
-   "dups": [
-    "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092222-nabidka-pronajem-bytu-u-splavu-zlin"
-   ]
+   "dups": []
   },
   {
    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1096137-nabidka-pronajem-bytu-hlavni-zubri",
@@ -1402,10 +1400,8 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
-   "dups": [
-    "https://www.bezrealitky.cz/nemovitosti-byty-domy/627332-nabidka-pronajem-bytu-zasovska-valasske-mezirici"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1090793-nabidka-pronajem-bytu-partyzanska-roznov-pod-radhostem",
@@ -1520,7 +1516,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2515,7 +2511,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2647,7 +2643,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2805,7 +2801,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3032,7 +3028,7 @@
     }
    ],
    "last_seen": "2026-12-22",
-   "active": false,
+   "active": true,
    "dups": []
   },
   {
@@ -3846,6 +3842,79 @@
    "last_seen": "2026-12-22",
    "active": true,
    "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228064944/pronajem-bytu-21-64-m-otrokovice-evc-14615.php",
+   "title": "Pronájem bytu 2+1 64 m², Otrokovice, ev.č. 14615",
+   "price": 13500,
+   "locality": "Zlín 765 02",
+   "id": "reality.bazos.cz:228064944",
+   "disp": "2+1",
+   "area": 64.0,
+   "minutes": 20,
+   "ppm": 211,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-22",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php",
+   "title": "Zrekonstruovaný byt 2+kk se zahrádkou a parkovacím stáním -",
+   "price": 15000,
+   "locality": "Uherské Hradiště 688 01",
+   "id": "reality.bazos.cz:228062331",
+   "disp": "2+kk",
+   "area": 68.0,
+   "minutes": null,
+   "ppm": 221,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-22",
+   "active": true,
+   "dups": [
+    "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101434-nabidka-pronajem-bytu-u-zastavky-uhersky-brod"
+   ]
+  },
+  {
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1101434-nabidka-pronajem-bytu-u-zastavky-uhersky-brod",
+   "title": "DISP_2_KK",
+   "price": 15000,
+   "area": 68.0,
+   "lat": 49.0317125,
+   "lon": 17.62357,
+   "locality": "",
+   "id": "www.bezrealitky.cz:1101434",
+   "disp": "2+kk",
+   "minutes": null,
+   "km": 21.9,
+   "ppm": 221,
+   "source": "Bezrealitky",
+   "first_seen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-22",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php"
+   ]
   }
  ]
 }
