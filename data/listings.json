@@ -984,7 +984,7 @@
    }
   ],
   "last_seen": "2026-12-23",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "www.bezrealitky.cz:1096137": {
@@ -2441,8 +2441,8 @@
     "p": 10900
    }
   ],
-  "last_seen": "2026-12-22",
-  "active": false,
+  "last_seen": "2026-12-23",
+  "active": true,
   "dups": []
  },
  "reality.bazos.cz:227785050": {
@@ -2714,8 +2714,8 @@
     "p": 12000
    }
   ],
-  "last_seen": "2026-12-15",
-  "active": false,
+  "last_seen": "2026-12-23",
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6b07d9a93c1a96a3dc06197b": {
@@ -3121,7 +3121,7 @@
    }
   ],
   "last_seen": "2026-12-23",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227915248": {
@@ -3232,7 +3232,9 @@
   ],
   "last_seen": "2026-12-23",
   "active": true,
-  "dups": []
+  "dups": [
+   "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/"
+  ]
  },
  "reality.idnes.cz:6b2586bca5d67d66520ac61b": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/",
@@ -3252,9 +3254,11 @@
     "p": 15000
    }
   ],
-  "last_seen": "2026-12-22",
-  "active": false,
-  "dups": []
+  "last_seen": "2026-12-23",
+  "active": true,
+  "dups": [
+   "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
+  ]
  },
  "reality.bazos.cz:227946170": {
   "url": "https://reality.bazos.cz/inzerat/227946170/pronajem-bytu-1kk-36-m-zlin-mladcova-zarizeny-od-uno.php",
@@ -3568,7 +3572,9 @@
   ],
   "last_seen": "2026-12-23",
   "active": true,
-  "dups": []
+  "dups": [
+   "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-k-capka/6b2a85e0971661d84c0a27a3/"
+  ]
  },
  "reality.bazos.cz:228062331": {
   "url": "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php",
@@ -3667,5 +3673,29 @@
   "last_seen": "2026-12-23",
   "active": true,
   "dups": []
+ },
+ "reality.idnes.cz:6b2a85e0971661d84c0a27a3": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-k-capka/6b2a85e0971661d84c0a27a3/",
+  "title": "pronájem bytu 2+1 64 m²",
+  "price": 13500,
+  "locality": "K. Čapka, Otrokovice",
+  "id": "reality.idnes.cz:6b2a85e0971661d84c0a27a3",
+  "disp": "2+1",
+  "area": 64.0,
+  "minutes": 20,
+  "ppm": 211,
+  "source": "iDNES Reality – Otrokovice",
+  "first_seen": "2026-12-23",
+  "history": [
+   {
+    "d": "2026-12-23",
+    "p": 13500
+   }
+  ],
+  "last_seen": "2026-12-23",
+  "active": true,
+  "dups": [
+   "https://reality.bazos.cz/inzerat/228064944/pronajem-bytu-21-64-m-otrokovice-evc-14615.php"
+  ]
  }
 }

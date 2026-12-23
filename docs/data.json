@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:27+01:00",
+ "generated": "2026-12-23T11:13+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,22 +26,22 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "45 nabídek",
-   "kept": 29,
+   "msg": "46 nabídek",
+   "kept": 30,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
    "name": "iDNES Reality – Otrokovice",
    "status": "ok",
-   "msg": "9 nabídek",
-   "kept": 7,
+   "msg": "11 nabídek",
+   "kept": 9,
    "url": "https://reality.idnes.cz/s/pronajem/byty/otrokovice/"
   },
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "15 nabídek",
-   "kept": 8,
+   "msg": "14 nabídek",
+   "kept": 7,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -281,10 +281,10 @@
    "1+kk / 1+1": {
     "n": 41,
     "median": 11900,
-    "ppm": 356
+    "ppm": 359
    },
    "2+kk / 2+1": {
-    "n": 32,
+    "n": 34,
     "median": 13675,
     "ppm": 245
    },
@@ -1293,7 +1293,7 @@
     }
    ],
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2750,8 +2750,8 @@
      "p": 10900
     }
    ],
-   "last_seen": "2026-12-22",
-   "active": false,
+   "last_seen": "2026-12-23",
+   "active": true,
    "dups": []
   },
   {
@@ -3023,8 +3023,8 @@
      "p": 12000
     }
    ],
-   "last_seen": "2026-12-15",
-   "active": false,
+   "last_seen": "2026-12-23",
+   "active": true,
    "dups": []
   },
   {
@@ -3430,7 +3430,7 @@
     }
    ],
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3541,7 +3541,9 @@
    ],
    "last_seen": "2026-12-23",
    "active": true,
-   "dups": []
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/"
+   ]
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-snp/6b2586bca5d67d66520ac61b/",
@@ -3561,9 +3563,11 @@
      "p": 15000
     }
    ],
-   "last_seen": "2026-12-22",
-   "active": false,
-   "dups": []
+   "last_seen": "2026-12-23",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/227920301/pronajem-bytu-21-64-m-otrokovice-kvitkovice.php"
+   ]
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227946170/pronajem-bytu-1kk-36-m-zlin-mladcova-zarizeny-od-uno.php",
@@ -3877,7 +3881,9 @@
    ],
    "last_seen": "2026-12-23",
    "active": true,
-   "dups": []
+   "dups": [
+    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-k-capka/6b2a85e0971661d84c0a27a3/"
+   ]
   },
   {
    "url": "https://reality.bazos.cz/inzerat/228062331/zrekonstruovany-byt-2kk-se-zahradkou-a-parkovacim-stanim.php",
@@ -3976,6 +3982,30 @@
    "last_seen": "2026-12-23",
    "active": true,
    "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-k-capka/6b2a85e0971661d84c0a27a3/",
+   "title": "pronájem bytu 2+1 64 m²",
+   "price": 13500,
+   "locality": "K. Čapka, Otrokovice",
+   "id": "reality.idnes.cz:6b2a85e0971661d84c0a27a3",
+   "disp": "2+1",
+   "area": 64.0,
+   "minutes": 20,
+   "ppm": 211,
+   "source": "iDNES Reality – Otrokovice",
+   "first_seen": "2026-12-23",
+   "history": [
+    {
+     "d": "2026-12-23",
+     "p": 13500
+    }
+   ],
+   "last_seen": "2026-12-23",
+   "active": true,
+   "dups": [
+    "https://reality.bazos.cz/inzerat/228064944/pronajem-bytu-21-64-m-otrokovice-evc-14615.php"
+   ]
   }
  ]
 }
