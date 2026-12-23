@@ -2463,8 +2463,8 @@
     "p": 4400
    }
   ],
-  "last_seen": "2026-12-22",
-  "active": false,
+  "last_seen": "2026-12-23",
+  "active": true,
   "dups": []
  },
  "reality.bazos.cz:227784426": {
@@ -3279,7 +3279,7 @@
    }
   ],
   "last_seen": "2026-12-23",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227973280": {
