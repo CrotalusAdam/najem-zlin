@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:34+01:00",
+ "generated": "2026-12-24T19:49+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -297,12 +297,12 @@
   {
    "d": "2026-12-24",
    "1+kk / 1+1": {
-    "n": 38,
-    "median": 11950,
-    "ppm": 372
+    "n": 37,
+    "median": 12000,
+    "ppm": 364
    },
    "2+kk / 2+1": {
-    "n": 36,
+    "n": 37,
     "median": 13850,
     "ppm": 235
    },
@@ -3813,7 +3813,7 @@
     }
    ],
    "last_seen": "2026-12-24",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -4120,6 +4120,28 @@
    ],
    "last_seen": "2026-12-24",
    "active": false,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228119589/pronajem-bytu-21-lidicka-otrokovice.php",
+   "title": "Pronájem bytu 2+1  Lidická, Otrokovice",
+   "price": 13000,
+   "locality": "Zlín 765 02",
+   "id": "reality.bazos.cz:228119589",
+   "disp": "2+1",
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-24",
+   "history": [
+    {
+     "d": "2026-12-24",
+     "p": 13000
+    }
+   ],
+   "last_seen": "2026-12-24",
+   "active": true,
    "dups": []
   }
  ]

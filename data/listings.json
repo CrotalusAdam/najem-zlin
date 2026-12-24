@@ -3486,7 +3486,7 @@
    }
   ],
   "last_seen": "2026-12-24",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:228019020": {
@@ -3793,6 +3793,28 @@
   ],
   "last_seen": "2026-12-24",
   "active": false,
+  "dups": []
+ },
+ "reality.bazos.cz:228119589": {
+  "url": "https://reality.bazos.cz/inzerat/228119589/pronajem-bytu-21-lidicka-otrokovice.php",
+  "title": "Pronájem bytu 2+1  Lidická, Otrokovice",
+  "price": 13000,
+  "locality": "Zlín 765 02",
+  "id": "reality.bazos.cz:228119589",
+  "disp": "2+1",
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-24",
+  "history": [
+   {
+    "d": "2026-12-24",
+    "p": 13000
+   }
+  ],
+  "last_seen": "2026-12-24",
+  "active": true,
   "dups": []
  }
 }
