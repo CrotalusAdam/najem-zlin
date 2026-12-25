@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:29+01:00",
+ "generated": "2026-12-25T07:11+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -315,7 +315,7 @@
   {
    "d": "2026-12-25",
    "1+kk / 1+1": {
-    "n": 37,
+    "n": 36,
     "median": 12000,
     "ppm": 364
    },
@@ -2790,7 +2790,7 @@
     }
    ],
    "last_seen": "2026-12-25",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3179,7 +3179,7 @@
   {
    "url": "https://reality.bazos.cz/inzerat/227809499/levny-krasny-byt-zlin.php",
    "title": "LEVNÝ KRÁSNÝ BYT ZLÍN",
-   "price": 13900,
+   "price": 14900,
    "locality": "Zlín 760 05",
    "id": "reality.bazos.cz:227809499",
    "disp": null,
@@ -3192,6 +3192,10 @@
     {
      "d": "2026-12-16",
      "p": 13900
+    },
+    {
+     "d": "2026-12-25",
+     "p": 14900
     }
    ],
    "last_seen": "2026-12-25",
@@ -4156,6 +4160,28 @@
     {
      "d": "2026-12-24",
      "p": 13000
+    }
+   ],
+   "last_seen": "2026-12-25",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228126155/krasny-levny-byt-k-pronajmu.php",
+   "title": "Krásný levný byt k pronájmu",
+   "price": 14900,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:228126155",
+   "disp": null,
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-25",
+   "history": [
+    {
+     "d": "2026-12-25",
+     "p": 14900
     }
    ],
    "last_seen": "2026-12-25",
