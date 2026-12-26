@@ -2876,7 +2876,7 @@
    }
   ],
   "last_seen": "2026-12-26",
-  "active": false,
+  "active": true,
   "dups": []
  },
  "reality.bazos.cz:227800252": {
@@ -3909,7 +3909,7 @@
    }
   ],
   "last_seen": "2026-12-26",
-  "active": true,
+  "active": false,
   "dups": []
  }
 }

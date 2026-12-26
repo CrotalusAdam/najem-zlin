@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:59+01:00",
+ "generated": "2026-12-26T14:14+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -3239,7 +3239,7 @@
     }
    ],
    "last_seen": "2026-12-26",
-   "active": false,
+   "active": true,
    "dups": []
   },
   {
@@ -4272,7 +4272,7 @@
     }
    ],
    "last_seen": "2026-12-26",
-   "active": true,
+   "active": false,
    "dups": []
   }
  ]
