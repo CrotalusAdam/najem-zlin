@@ -2854,7 +2854,7 @@
    }
   ],
   "last_seen": "2026-12-27",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227809428": {
@@ -3928,6 +3928,28 @@
    {
     "d": "2026-12-27",
     "p": 16000
+   }
+  ],
+  "last_seen": "2026-12-27",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228191170": {
+  "url": "https://reality.bazos.cz/inzerat/228191170/pronajmu-byt-s-privatni-virivkou.php",
+  "title": "Pronajmu byt s privátní Vířivkou",
+  "price": 2490,
+  "locality": "Zlín 763 26",
+  "id": "reality.bazos.cz:228191170",
+  "disp": null,
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-27",
+  "history": [
+   {
+    "d": "2026-12-27",
+    "p": 2490
    }
   ],
   "last_seen": "2026-12-27",
