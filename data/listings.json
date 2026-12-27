@@ -3955,5 +3955,27 @@
   "last_seen": "2026-12-27",
   "active": true,
   "dups": []
+ },
+ "reality.bazos.cz:228218858": {
+  "url": "https://reality.bazos.cz/inzerat/228218858/podnajem-1patra-rd-uh-maratice.php",
+  "title": "Podnájem dvou pokojů v 1.patře RD UH-Mařatice",
+  "price": 10000,
+  "locality": "Uherské Hradiště 686 05",
+  "id": "reality.bazos.cz:228218858",
+  "disp": "pokoj",
+  "area": null,
+  "minutes": null,
+  "ppm": null,
+  "source": "Bazoš – spolubydlení",
+  "first_seen": "2026-12-27",
+  "history": [
+   {
+    "d": "2026-12-27",
+    "p": 10000
+   }
+  ],
+  "last_seen": "2026-12-27",
+  "active": true,
+  "dups": []
  }
 }
