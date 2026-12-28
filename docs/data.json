@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:19+01:00",
+ "generated": "2026-12-28T21:04+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -12,22 +12,22 @@
   {
    "name": "Bazoš – byty",
    "status": "ok",
-   "msg": "39 nabídek",
-   "kept": 31,
+   "msg": "40 nabídek",
+   "kept": 32,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
    "name": "Bazoš – spolubydlení",
-   "status": "ok",
-   "msg": "11 nabídek",
-   "kept": 5,
+   "status": "error",
+   "msg": "HTTPError: 502 Server Error: Bad Gateway for url: https://reality.bazos.cz/pronajmu/podnajem/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano",
+   "kept": 0,
    "url": "https://reality.bazos.cz/pronajmu/podnajem/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "43 nabídek",
-   "kept": 27,
+   "msg": "44 nabídek",
+   "kept": 29,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -369,14 +369,14 @@
   {
    "d": "2026-12-28",
    "1+kk / 1+1": {
-    "n": 32,
-    "median": 11950,
-    "ppm": 339
+    "n": 34,
+    "median": 11850,
+    "ppm": 341
    },
    "2+kk / 2+1": {
-    "n": 39,
-    "median": 13850,
-    "ppm": 235
+    "n": 40,
+    "median": 13925,
+    "ppm": 234
    },
    "pokoj": {
     "n": 5,
@@ -2732,7 +2732,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3180,25 +3180,29 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": false,
+   "active": true,
    "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-smetanova/6b06e189ac627bd534005b26/",
    "title": "pronájem bytu 2+kk 52 m²",
-   "price": 13500,
+   "price": 13000,
    "locality": "Smetanova, Zlín",
    "id": "reality.idnes.cz:6b06e189ac627bd534005b26",
    "disp": "2+kk",
    "area": 52.0,
    "minutes": 20,
-   "ppm": 260,
+   "ppm": 250,
    "source": "iDNES Reality – Zlín",
    "first_seen": "2026-12-15",
    "history": [
     {
      "d": "2026-12-15",
      "p": 13500
+    },
+    {
+     "d": "2026-12-28",
+     "p": 13000
     }
    ],
    "last_seen": "2026-12-28",
@@ -4204,7 +4208,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -4402,6 +4406,94 @@
     {
      "d": "2026-12-28",
      "p": 9900
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228250151/uhersky-brod-pronajem-bytu-21-69-m-satna-2-prostorne-sk.php",
+   "title": "Uherský Brod, pronájem bytu 2+1 69 m², šatna, 2 prostorné sk",
+   "price": 15000,
+   "locality": "Uherské Hradiště 688 01",
+   "id": "reality.bazos.cz:228250151",
+   "disp": "2+1",
+   "area": 69.0,
+   "minutes": null,
+   "ppm": 217,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 15000
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228244069/zlin-lesni-ctvrt-pronajem.php",
+   "title": "Zlín - Lesní čtvrť pronájem",
+   "price": 11000,
+   "locality": "Zlín 760 01",
+   "id": "reality.bazos.cz:228244069",
+   "disp": "1+1",
+   "area": null,
+   "minutes": 20,
+   "ppm": null,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-sevcovska/6b32363a62b404663e0c5a35/",
+   "title": "pronájem bytu 1+1 42 m²",
+   "price": 11000,
+   "locality": "Ševcovská, Zlín",
+   "id": "reality.idnes.cz:6b32363a62b404663e0c5a35",
+   "disp": "1+1",
+   "area": 42.0,
+   "minutes": 20,
+   "ppm": 262,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 11000
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-mlynem/6a1383a9b5dc5610760c81e4/",
+   "title": "pronájem bytu 2+1 79 m²",
+   "price": 16000,
+   "locality": "Pod Mlýnem, Zlín - Příluky",
+   "id": "reality.idnes.cz:6a1383a9b5dc5610760c81e4",
+   "disp": "2+1",
+   "area": 79.0,
+   "minutes": 25,
+   "ppm": 203,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 16000
     }
    ],
    "last_seen": "2026-12-28",
