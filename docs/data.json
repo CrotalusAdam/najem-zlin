@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:14+01:00",
+ "generated": "2026-12-28T09:19+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -12,8 +12,8 @@
   {
    "name": "Bazoš – byty",
    "status": "ok",
-   "msg": "40 nabídek",
-   "kept": 32,
+   "msg": "39 nabídek",
+   "kept": 31,
    "url": "https://reality.bazos.cz/pronajmu/byt/?hledat=&rubriky=reality&hlokalita=76001&humkreis=25&cenaod=&cenado=16000&order=&crp=&kitx=ano"
   },
   {
@@ -26,8 +26,8 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "46 nabídek",
-   "kept": 30,
+   "msg": "43 nabídek",
+   "kept": 27,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -369,14 +369,14 @@
   {
    "d": "2026-12-28",
    "1+kk / 1+1": {
-    "n": 35,
-    "median": 12000,
-    "ppm": 364
+    "n": 32,
+    "median": 11950,
+    "ppm": 339
    },
    "2+kk / 2+1": {
-    "n": 40,
+    "n": 39,
     "median": 13850,
-    "ppm": 234
+    "ppm": 235
    },
    "pokoj": {
     "n": 5,
@@ -2731,8 +2731,8 @@
      "p": 6500
     }
    ],
-   "last_seen": "2026-12-23",
-   "active": false,
+   "last_seen": "2026-12-28",
+   "active": true,
    "dups": []
   },
   {
@@ -3024,7 +3024,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3071,10 +3071,7 @@
    ],
    "last_seen": "2026-12-28",
    "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php",
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b10c8766fef6fa1050ae6ac/",
@@ -3117,7 +3114,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3139,7 +3136,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3183,7 +3180,7 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3341,10 +3338,8 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php",
@@ -3410,9 +3405,7 @@
    ],
    "last_seen": "2026-12-28",
    "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227829294/pronajem-bytu-1kk-22-m-otrokovice-ul-tr-osvobozeni.php"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php",
@@ -3433,11 +3426,8 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/",
@@ -3458,11 +3448,8 @@
     }
    ],
    "last_seen": "2026-12-28",
-   "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
-    "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227870572/pronajem-bytu-2kk-v-rd-havrice-uhersky-brod.php",
@@ -4371,6 +4358,50 @@
     {
      "d": "2026-12-27",
      "p": 10000
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228228694/1kk-zlin-na-honech-i.php",
+   "title": "1+KK Kroměříž, přímo od majitele, bez provize RK",
+   "price": 9500,
+   "locality": "Kroměříž 767 01",
+   "id": "reality.bazos.cz:228228694",
+   "disp": "1+kk",
+   "area": 28.0,
+   "minutes": null,
+   "ppm": 339,
+   "source": "Bazoš – byty",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 9500
+    }
+   ],
+   "last_seen": "2026-12-28",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-trida-svobody/6ad37d63e8f300a41106897c/",
+   "title": "pronájem bytu 1+kk 21 m²",
+   "price": 9900,
+   "locality": "třída Svobody, Zlín - Malenovice",
+   "id": "reality.idnes.cz:6ad37d63e8f300a41106897c",
+   "disp": "1+kk",
+   "area": 21.0,
+   "minutes": 15,
+   "ppm": 471,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2026-12-28",
+   "history": [
+    {
+     "d": "2026-12-28",
+     "p": 9900
     }
    ],
    "last_seen": "2026-12-28",

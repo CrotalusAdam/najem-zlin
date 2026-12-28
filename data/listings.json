@@ -2332,8 +2332,8 @@
     "p": 6500
    }
   ],
-  "last_seen": "2026-12-23",
-  "active": false,
+  "last_seen": "2026-12-28",
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6b113940f829b88d610b2bd9": {
@@ -2625,7 +2625,7 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b096ff94bcaf48d1a0b31e5": {
@@ -2672,10 +2672,7 @@
   ],
   "last_seen": "2026-12-28",
   "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php",
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/"
-  ]
+  "dups": []
  },
  "reality.idnes.cz:6b10c8766fef6fa1050ae6ac": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b10c8766fef6fa1050ae6ac/",
@@ -2718,7 +2715,7 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b07d9a93c1a96a3dc06197b": {
@@ -2740,7 +2737,7 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6af5a183e4c23979bf0f691d": {
@@ -2784,7 +2781,7 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b06e189ac627bd534005b26": {
@@ -2942,10 +2939,8 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/otrokovice-tr-osvobozeni/6b227a7c33ba64ae070c9e6e/"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.bazos.cz:227821864": {
   "url": "https://reality.bazos.cz/inzerat/227821864/pronajem-byt-11-34-m-zlin-mokra-ii.php",
@@ -3011,9 +3006,7 @@
   ],
   "last_seen": "2026-12-28",
   "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227829294/pronajem-bytu-1kk-22-m-otrokovice-ul-tr-osvobozeni.php"
-  ]
+  "dups": []
  },
  "reality.bazos.cz:227848384": {
   "url": "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php",
@@ -3034,11 +3027,8 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.idnes.cz:6b22dc3fb516594f0f0bf6e7": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-devadesata/6b22dc3fb516594f0f0bf6e7/",
@@ -3059,11 +3049,8 @@
    }
   ],
   "last_seen": "2026-12-28",
-  "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
-   "https://reality.bazos.cz/inzerat/227848384/pronajem-byt-1kk-40-m-zlin-devadesata.php"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.bazos.cz:227870572": {
   "url": "https://reality.bazos.cz/inzerat/227870572/pronajem-bytu-2kk-v-rd-havrice-uhersky-brod.php",
@@ -3972,6 +3959,50 @@
    {
     "d": "2026-12-27",
     "p": 10000
+   }
+  ],
+  "last_seen": "2026-12-28",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228228694": {
+  "url": "https://reality.bazos.cz/inzerat/228228694/1kk-zlin-na-honech-i.php",
+  "title": "1+KK Kroměříž, přímo od majitele, bez provize RK",
+  "price": 9500,
+  "locality": "Kroměříž 767 01",
+  "id": "reality.bazos.cz:228228694",
+  "disp": "1+kk",
+  "area": 28.0,
+  "minutes": null,
+  "ppm": 339,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-28",
+  "history": [
+   {
+    "d": "2026-12-28",
+    "p": 9500
+   }
+  ],
+  "last_seen": "2026-12-28",
+  "active": true,
+  "dups": []
+ },
+ "reality.idnes.cz:6ad37d63e8f300a41106897c": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-trida-svobody/6ad37d63e8f300a41106897c/",
+  "title": "pronájem bytu 1+kk 21 m²",
+  "price": 9900,
+  "locality": "třída Svobody, Zlín - Malenovice",
+  "id": "reality.idnes.cz:6ad37d63e8f300a41106897c",
+  "disp": "1+kk",
+  "area": 21.0,
+  "minutes": 15,
+  "ppm": 471,
+  "source": "iDNES Reality – Zlín",
+  "first_seen": "2026-12-28",
+  "history": [
+   {
+    "d": "2026-12-28",
+    "p": 9900
    }
   ],
   "last_seen": "2026-12-28",
