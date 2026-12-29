@@ -2557,7 +2557,7 @@
    }
   ],
   "last_seen": "2026-12-29",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b21103b931ecd8997068968": {
@@ -2921,7 +2921,7 @@
    }
   ],
   "last_seen": "2026-12-29",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227829294": {
@@ -4077,7 +4077,9 @@
   ],
   "last_seen": "2026-12-29",
   "active": true,
-  "dups": []
+  "dups": [
+   "https://reality.bazos.cz/inzerat/228284871/pronajem-byt-11-42-m-zlin-sevcovska.php"
+  ]
  },
  "reality.idnes.cz:6a1383a9b5dc5610760c81e4": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-mlynem/6a1383a9b5dc5610760c81e4/",
@@ -4095,6 +4097,52 @@
    {
     "d": "2026-12-28",
     "p": 16000
+   }
+  ],
+  "last_seen": "2026-12-29",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228284871": {
+  "url": "https://reality.bazos.cz/inzerat/228284871/pronajem-byt-11-42-m-zlin-sevcovska.php",
+  "title": "Pronájem, byt 1+1, 42 m², Zlín, Ševcovská",
+  "price": 11000,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:228284871",
+  "disp": "1+1",
+  "area": 42.0,
+  "minutes": 20,
+  "ppm": 262,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-29",
+  "history": [
+   {
+    "d": "2026-12-29",
+    "p": 11000
+   }
+  ],
+  "last_seen": "2026-12-29",
+  "active": true,
+  "dups": [
+   "https://reality.idnes.cz/detail/pronajem/byt/zlin-sevcovska/6b32363a62b404663e0c5a35/"
+  ]
+ },
+ "reality.idnes.cz:6b33a36f5421eaff370748e8": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-pod-hradem-i/6b33a36f5421eaff370748e8/",
+  "title": "pronájem bytu 1+kk 34 m²",
+  "price": 15000,
+  "locality": "Pod Hradem I, Zlín - Malenovice",
+  "id": "reality.idnes.cz:6b33a36f5421eaff370748e8",
+  "disp": "1+kk",
+  "area": 34.0,
+  "minutes": 15,
+  "ppm": 441,
+  "source": "iDNES Reality – Zlín",
+  "first_seen": "2026-12-29",
+  "history": [
+   {
+    "d": "2026-12-29",
+    "p": 15000
    }
   ],
   "last_seen": "2026-12-29",
