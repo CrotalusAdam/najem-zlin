@@ -1086,8 +1086,8 @@
     "p": 11000
    }
   ],
-  "last_seen": "2026-12-19",
-  "active": false,
+  "last_seen": "2026-12-30",
+  "active": true,
   "dups": []
  },
  "www.bezrealitky.cz:1092222": {
@@ -2400,9 +2400,7 @@
   ],
   "last_seen": "2026-12-30",
   "active": true,
-  "dups": [
-   "https://reality.idnes.cz/detail/pronajem/byt/zlin-hrncirska/6b096ff94bcaf48d1a0b31e5/"
-  ]
+  "dups": []
  },
  "reality.bazos.cz:227790486": {
   "url": "https://reality.bazos.cz/inzerat/227790486/pronajem-bytu-11-ihned-evc-zl05016.php",
@@ -2647,10 +2645,8 @@
    }
   ],
   "last_seen": "2026-12-30",
-  "active": true,
-  "dups": [
-   "https://reality.bazos.cz/inzerat/227016704/pronajem-byt-2kk-82-m2-zlin-ul-hrncirska-evc-03713.php"
-  ]
+  "active": false,
+  "dups": []
  },
  "reality.idnes.cz:6b038f490c12d6032702f783": {
   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
@@ -2780,8 +2776,8 @@
     "p": 10400
    }
   ],
-  "last_seen": "2026-12-29",
-  "active": false,
+  "last_seen": "2026-12-30",
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6b06e189ac627bd534005b26": {
@@ -3097,7 +3093,7 @@
    }
   ],
   "last_seen": "2026-12-30",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227899286": {
@@ -4143,6 +4139,28 @@
    {
     "d": "2026-12-29",
     "p": 15000
+   }
+  ],
+  "last_seen": "2026-12-30",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228314198": {
+  "url": "https://reality.bazos.cz/inzerat/228314198/pronajem-bytu-21-zlin-podvesna-iv.php",
+  "title": "Pronájem bytu 2+1 Zlín, Podvesná IV",
+  "price": 12400,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:228314198",
+  "disp": "2+1",
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-30",
+  "history": [
+   {
+    "d": "2026-12-30",
+    "p": 12400
    }
   ],
   "last_seen": "2026-12-30",
