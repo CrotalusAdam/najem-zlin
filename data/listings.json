@@ -380,7 +380,7 @@
    }
   ],
   "last_seen": "2026-12-31",
-  "active": false,
+  "active": true,
   "dups": []
  },
  "reality.idnes.cz:6ad2052f2ab50cdafc0022be": {
@@ -402,7 +402,7 @@
    }
   ],
   "last_seen": "2026-12-31",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6afb01b9e57d81ee33070256": {
@@ -3075,7 +3075,7 @@
    }
   ],
   "last_seen": "2026-12-31",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227867596": {
@@ -3163,7 +3163,7 @@
    }
   ],
   "last_seen": "2026-12-31",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:227907810": {
@@ -3185,7 +3185,7 @@
    }
   ],
   "last_seen": "2026-12-31",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6b255672251629e6c3011c86": {
@@ -4165,6 +4165,94 @@
    {
     "d": "2026-12-30",
     "p": 12400
+   }
+  ],
+  "last_seen": "2026-12-31",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228365324": {
+  "url": "https://reality.bazos.cz/inzerat/228365324/2kk-zlin-breznicka-nevybaveny-od-122027.php",
+  "title": "2+kk Zlín - Březnická, nevybavený, od 1.2.2027",
+  "price": 13500,
+  "locality": "Zlín 760 01",
+  "id": "reality.bazos.cz:228365324",
+  "disp": "2+kk",
+  "area": null,
+  "minutes": 20,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-31",
+  "history": [
+   {
+    "d": "2026-12-31",
+    "p": 13500
+   }
+  ],
+  "last_seen": "2026-12-31",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228360782": {
+  "url": "https://reality.bazos.cz/inzerat/228360782/pronajem-noveho-bytu-1kk-uherske-hradiste-centrum.php",
+  "title": "Pronájem nového bytu 1+kk Uherské Hradiště centrum",
+  "price": 13000,
+  "locality": "Uherské Hradiště 686 01",
+  "id": "reality.bazos.cz:228360782",
+  "disp": "1+kk",
+  "area": null,
+  "minutes": 15,
+  "ppm": null,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-31",
+  "history": [
+   {
+    "d": "2026-12-31",
+    "p": 13000
+   }
+  ],
+  "last_seen": "2026-12-31",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228356925": {
+  "url": "https://reality.bazos.cz/inzerat/228356925/pronajem-bytu-11-49-m-napajedla-ul-trida-tomase-bati.php",
+  "title": "Pronájem bytu 1+1, 49 m², Napajedla, ul. třída Tomáše Bati",
+  "price": 14000,
+  "locality": "Zlín 763 61",
+  "id": "reality.bazos.cz:228356925",
+  "disp": "1+1",
+  "area": 49.0,
+  "minutes": 35,
+  "ppm": 286,
+  "source": "Bazoš – byty",
+  "first_seen": "2026-12-31",
+  "history": [
+   {
+    "d": "2026-12-31",
+    "p": 14000
+   }
+  ],
+  "last_seen": "2026-12-31",
+  "active": true,
+  "dups": []
+ },
+ "reality.idnes.cz:6b3695fbfbd126e2670c95c5": {
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-breznicka/6b3695fbfbd126e2670c95c5/",
+  "title": "pronájem bytu 2+kk 47 m²",
+  "price": 13500,
+  "locality": "Březnická, Zlín",
+  "id": "reality.idnes.cz:6b3695fbfbd126e2670c95c5",
+  "disp": "2+kk",
+  "area": 47.0,
+  "minutes": 20,
+  "ppm": 287,
+  "source": "iDNES Reality – Zlín",
+  "first_seen": "2026-12-31",
+  "history": [
+   {
+    "d": "2026-12-31",
+    "p": 13500
    }
   ],
   "last_seen": "2026-12-31",
