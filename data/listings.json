@@ -468,7 +468,7 @@
    }
   ],
   "last_seen": "2027-01-01",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.idnes.cz:6af18ffadef6ec0fb30d767e": {
@@ -3162,8 +3162,8 @@
     "p": 8500
    }
   ],
-  "last_seen": "2026-12-31",
-  "active": false,
+  "last_seen": "2027-01-01",
+  "active": true,
   "dups": []
  },
  "reality.bazos.cz:227907810": {
@@ -3393,7 +3393,7 @@
    }
   ],
   "last_seen": "2027-01-01",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:228028758": {
@@ -3547,7 +3547,7 @@
    }
   ],
   "last_seen": "2027-01-01",
-  "active": true,
+  "active": false,
   "dups": []
  },
  "reality.bazos.cz:228064944": {
@@ -4253,6 +4253,28 @@
    {
     "d": "2026-12-31",
     "p": 13500
+   }
+  ],
+  "last_seen": "2027-01-01",
+  "active": true,
+  "dups": []
+ },
+ "reality.bazos.cz:228385161": {
+  "url": "https://reality.bazos.cz/inzerat/228385161/pronajem-bytu-2kk.php",
+  "title": "Pronájem bytu 2+kk Slavičín",
+  "price": 12000,
+  "locality": "Zlín 763 21",
+  "id": "reality.bazos.cz:228385161",
+  "disp": "2+kk",
+  "area": 41.0,
+  "minutes": 20,
+  "ppm": 293,
+  "source": "Bazoš – byty",
+  "first_seen": "2027-01-01",
+  "history": [
+   {
+    "d": "2027-01-01",
+    "p": 12000
    }
   ],
   "last_seen": "2027-01-01",

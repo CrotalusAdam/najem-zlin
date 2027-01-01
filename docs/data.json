@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:27+01:00",
+ "generated": "2027-01-01T18:29+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,8 +26,8 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "38 nabídek",
-   "kept": 25,
+   "msg": "37 nabídek",
+   "kept": 24,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "16 nabídek",
+   "msg": "15 nabídek",
    "kept": 9,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
@@ -441,19 +441,19 @@
   {
    "d": "2027-01-01",
    "1+kk / 1+1": {
-    "n": 31,
-    "median": 11800,
+    "n": 32,
+    "median": 11650,
     "ppm": 324
    },
    "2+kk / 2+1": {
-    "n": 40,
+    "n": 39,
     "median": 13850,
     "ppm": 234
    },
    "pokoj": {
-    "n": 5,
-    "median": 5800,
-    "ppm": 310
+    "n": 4,
+    "median": 6200,
+    "ppm": 259
    }
   }
  ],
@@ -939,7 +939,7 @@
     }
    ],
    "last_seen": "2027-01-01",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -3633,8 +3633,8 @@
      "p": 8500
     }
    ],
-   "last_seen": "2026-12-31",
-   "active": false,
+   "last_seen": "2027-01-01",
+   "active": true,
    "dups": []
   },
   {
@@ -3864,7 +3864,7 @@
     }
    ],
    "last_seen": "2027-01-01",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -4018,7 +4018,7 @@
     }
    ],
    "last_seen": "2027-01-01",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -4724,6 +4724,28 @@
     {
      "d": "2026-12-31",
      "p": 13500
+    }
+   ],
+   "last_seen": "2027-01-01",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.bazos.cz/inzerat/228385161/pronajem-bytu-2kk.php",
+   "title": "Pronájem bytu 2+kk Slavičín",
+   "price": 12000,
+   "locality": "Zlín 763 21",
+   "id": "reality.bazos.cz:228385161",
+   "disp": "2+kk",
+   "area": 41.0,
+   "minutes": 20,
+   "ppm": 293,
+   "source": "Bazoš – byty",
+   "first_seen": "2027-01-01",
+   "history": [
+    {
+     "d": "2027-01-01",
+     "p": 12000
     }
    ],
    "last_seen": "2027-01-01",
