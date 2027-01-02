@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:31+01:00",
+ "generated": "2027-01-02T15:35+01:00",
  "work": {
   "name": "Technodat CAE",
   "address": "třída Tomáše Bati 3295, Zlín",
@@ -26,8 +26,8 @@
   {
    "name": "iDNES Reality – Zlín",
    "status": "ok",
-   "msg": "37 nabídek",
-   "kept": 24,
+   "msg": "40 nabídek",
+   "kept": 25,
    "url": "https://reality.idnes.cz/s/pronajem/byty/zlin/"
   },
   {
@@ -40,8 +40,8 @@
   {
    "name": "Bezrealitky",
    "status": "ok",
-   "msg": "15 nabídek",
-   "kept": 9,
+   "msg": "14 nabídek",
+   "kept": 8,
    "url": "https://www.bezrealitky.cz/vypis/nabidka-pronajem/byt/zlinsky-kraj"
   },
   {
@@ -461,17 +461,17 @@
    "1+kk / 1+1": {
     "n": 32,
     "median": 11650,
-    "ppm": 324
+    "ppm": 331
    },
    "2+kk / 2+1": {
-    "n": 39,
+    "n": 38,
     "median": 13850,
     "ppm": 234
    },
    "pokoj": {
-    "n": 4,
-    "median": 6200,
-    "ppm": 259
+    "n": 5,
+    "median": 5800,
+    "ppm": 310
    }
   }
  ],
@@ -823,10 +823,8 @@
     }
    ],
    "last_seen": "2027-01-02",
-   "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227022484/pronajem-moderniho-bytu-21-54-m-po-kompletni-rekonstrukc.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-lesenska/6a9fe80be5e450d32b0a85f5/",
@@ -934,8 +932,8 @@
      "p": 12800
     }
    ],
-   "last_seen": "2027-01-01",
-   "active": false,
+   "last_seen": "2027-01-02",
+   "active": true,
    "dups": []
   },
   {
@@ -956,8 +954,8 @@
      "p": 5800
     }
    ],
-   "last_seen": "2027-01-01",
-   "active": false,
+   "last_seen": "2027-01-02",
+   "active": true,
    "dups": []
   },
   {
@@ -1526,7 +1524,7 @@
     }
    ],
    "last_seen": "2027-01-02",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -1762,9 +1760,7 @@
    ],
    "last_seen": "2027-01-02",
    "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin/6af329bcb3708efd9e0ce7ae/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227618984/pronajem-bytu-1kk-46-m-hulin-evc-n10161.php",
@@ -2822,7 +2818,7 @@
     }
    ],
    "last_seen": "2027-01-02",
-   "active": true,
+   "active": false,
    "dups": []
   },
   {
@@ -2889,9 +2885,7 @@
    ],
    "last_seen": "2027-01-02",
    "active": true,
-   "dups": [
-    "https://reality.idnes.cz/detail/pronajem/byt/zlin-hrncirska/6b096ff94bcaf48d1a0b31e5/"
-   ]
+   "dups": []
   },
   {
    "url": "https://reality.bazos.cz/inzerat/227790486/pronajem-bytu-11-ihned-evc-zl05016.php",
@@ -3136,10 +3130,8 @@
     }
    ],
    "last_seen": "2027-01-02",
-   "active": true,
-   "dups": [
-    "https://reality.bazos.cz/inzerat/227016704/pronajem-byt-2kk-82-m2-zlin-ul-hrncirska-evc-03713.php"
-   ]
+   "active": false,
+   "dups": []
   },
   {
    "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-kvitkova/6b038f490c12d6032702f783/",
@@ -4764,6 +4756,50 @@
     {
      "d": "2027-01-01",
      "p": 12000
+    }
+   ],
+   "last_seen": "2027-01-02",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-l-vachy/6b38fa8df1d26602800a0612/",
+   "title": "pronájem bytu 2+kk 55 m²",
+   "price": 16000,
+   "locality": "L. Váchy, Zlín - Prštné",
+   "id": "reality.idnes.cz:6b38fa8df1d26602800a0612",
+   "disp": "2+kk",
+   "area": 55.0,
+   "minutes": 10,
+   "ppm": 291,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2027-01-02",
+   "history": [
+    {
+     "d": "2027-01-02",
+     "p": 16000
+    }
+   ],
+   "last_seen": "2027-01-02",
+   "active": true,
+   "dups": []
+  },
+  {
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/zlin-b-nemcove/6b38dcb582a201bd4b0e2766/",
+   "title": "pronájem bytu 1+kk 20 m²",
+   "price": 8750,
+   "locality": "B. Němcové, Zlín - Prštné",
+   "id": "reality.idnes.cz:6b38dcb582a201bd4b0e2766",
+   "disp": "1+kk",
+   "area": 20.0,
+   "minutes": 10,
+   "ppm": 438,
+   "source": "iDNES Reality – Zlín",
+   "first_seen": "2027-01-02",
+   "history": [
+    {
+     "d": "2027-01-02",
+     "p": 8750
     }
    ],
    "last_seen": "2027-01-02",
